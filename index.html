@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Chazz Labs V8.6 • Calm Research Studio</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{background:#0b1020;color:#f1f5ff;font:16px system-ui,Arial;margin:0}main{max-width:720px;margin:auto;padding:22px 16px 60px}h1{font-size:25px;margin:8px 0}.sub,small{color:#9eabc4}.panel{background:#151e32;border:1px solid #2b3953;border-radius:15px;padding:17px;margin-top:14px}.tag{color:#a5b4fc;font-weight:700;font-size:12px;letter-spacing:.08em}.signal{font-size:34px;font-weight:800;color:#fbbf24;margin:7px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.value{font-size:26px;font-weight:750;word-break:break-word}label{display:block;margin:12px 0 5px}input,button{font:inherit;padding:11px;border-radius:9px;border:1px solid #53627d;background:#0b1020;color:white;width:100%}button{background:#354a81;cursor:pointer;margin-top:10px}a{color:#a5b4fc}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.quick button{margin:0;padding:10px 4px}.quick button.selected{background:#6478bb;border-color:#b4c4ff}.stakeinfo{font-size:14px;color:#9eabc4}.green{color:#86efac}.red{color:#fca5a5}#log{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:180px;overflow:auto}.ok{color:#86efac}.bad{color:#fca5a5}.warn{color:#fde68a}</style><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Chazz Labs V9.1 • Strategy Intelligence</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{background:#0b1020;color:#f1f5ff;font:16px system-ui,Arial;margin:0}main{max-width:720px;margin:auto;padding:22px 16px 60px}h1{font-size:25px;margin:8px 0}.sub,small{color:#9eabc4}.panel{background:#151e32;border:1px solid #2b3953;border-radius:15px;padding:17px;margin-top:14px}.tag{color:#a5b4fc;font-weight:700;font-size:12px;letter-spacing:.08em}.signal{font-size:34px;font-weight:800;color:#fbbf24;margin:7px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.value{font-size:26px;font-weight:750;word-break:break-word}label{display:block;margin:12px 0 5px}input,button{font:inherit;padding:11px;border-radius:9px;border:1px solid #53627d;background:#0b1020;color:white;width:100%}button{background:#354a81;cursor:pointer;margin-top:10px}a{color:#a5b4fc}.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.quick button{margin:0;padding:10px 4px}.quick button.selected{background:#6478bb;border-color:#b4c4ff}.stakeinfo{font-size:14px;color:#9eabc4}.green{color:#86efac}.red{color:#fca5a5}#log{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;max-height:180px;overflow:auto}.ok{color:#86efac}.bad{color:#fca5a5}.warn{color:#fde68a}</style><style>
 :root{color-scheme:light;--cream:#f6f2eb;--paper:#fffcf7;--sand:#e9dfd0;--ink:#342d27;--muted:#817467;--line:#e8dfd3;--sage:#54735d;--clay:#a75f50}
 html{scroll-behavior:smooth}body{background:var(--cream);color:var(--ink);font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}main{max-width:1080px;padding:26px 20px 90px}h1{font-size:clamp(27px,4vw,39px);font-weight:680;letter-spacing:-.04em;margin:0 0 3px}h2{letter-spacing:-.025em;font-size:20px}.sub,small,.stakeinfo{color:var(--muted)}.tag{color:#7d746a;font-size:11px;letter-spacing:.13em}.panel{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:22px;margin-top:16px;box-shadow:0 4px 18px rgba(74,56,37,.035)}.value{font-weight:650;letter-spacing:-.025em;color:var(--ink)}.signal{color:var(--sage);font-weight:700}label{color:var(--ink)}input,button{background:#fffdf9;color:var(--ink);border:1px solid #d7ccbf}button{background:#e8dfd2;color:#463c33;font-weight:600;transition:background .15s ease}button:hover{background:#ddd1c0}button:focus-visible,input:focus-visible,a:focus-visible,.navtab:focus-visible{outline:3px solid #a6b7a1;outline-offset:2px}a,details summary{color:var(--sage)!important}.quick button.selected{background:#dce8d9;border-color:#9caf9b}.green,.ok{color:#50785b}.red,.bad{color:#a75f50}.warn{color:#a07840}#log{background:#f5f0e8;padding:12px;border-radius:12px}.studio-header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 20px}.studio-brand{font-size:19px;font-weight:750;letter-spacing:-.045em}.studio-kicker{font-size:10px;color:var(--muted);letter-spacing:.15em}.mode-pill{font-size:11px;font-weight:700;letter-spacing:.06em;border-radius:99px;background:#e6eee3;color:#53705a;padding:8px 12px;white-space:nowrap}.studio-intro{margin-bottom:18px}.studio-intro p{margin:0;color:var(--muted)}.studio-nav{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;position:sticky;top:0;background:rgba(246,242,235,.96);z-index:20;backdrop-filter:blur(12px)}.navtab{flex:1;min-width:115px;border-radius:12px;margin:0;padding:12px 15px;font-size:14px;white-space:nowrap;background:transparent;border:1px solid transparent}.navtab[aria-selected=true]{background:#e7ddcf;border-color:#d8cbbc;color:#42372f}.calm-note{background:#e9e5da;border:1px solid #ded8c9;padding:18px 20px;border-radius:16px;color:#5b6654;margin:12px 0 18px}.calm-note strong{display:block;font-size:16px;margin-bottom:3px}.calm-note span{font-size:13px;color:#727365}.view-panel[hidden]{display:none!important}.view-heading{margin:24px 0 6px}.view-heading h2{margin:0;font-size:22px}.view-heading p{margin:3px 0;color:var(--muted);font-size:14px}.view-heading[hidden]{display:none!important}.studio-footer{font-size:12px;color:var(--muted);margin-top:25px;text-align:center}.panel .grid{gap:14px}@media(max-width:600px){main{padding:18px 13px 60px}.panel{padding:17px}.studio-nav{margin:0 -4px}.navtab{min-width:98px;padding:10px}.studio-header{align-items:flex-start}.mode-pill{font-size:10px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
-</style></head><body><main><header class="studio-header"><div><div class="studio-brand">chazz labs.</div><div class="studio-kicker">MARKET RESEARCH STUDIO</div></div><span class="mode-pill">● PAPER MODE ONLY</span></header><div class="studio-intro"><h1>Your overview.</h1><p>A quieter place to observe, test, and learn.</p></div><nav aria-label="Dashboard sections" class="studio-nav"><button aria-selected="true" class="navtab" data-tab="home" type="button">Overview</button><button aria-selected="false" class="navtab" data-tab="paper" type="button">Paper trading</button><button aria-selected="false" class="navtab" data-tab="research" type="button">Research lab</button><button aria-selected="false" class="navtab" data-tab="data" type="button">Data center</button></nav><div class="view-heading" data-heading="data" hidden=""><h2>Data center</h2><p>Back up your local records before making updates.</p></div><div class="view-heading" data-heading="research" hidden=""><h2>Research lab</h2><p>Detailed model evidence, validation, and diagnostics.</p></div><div class="view-heading" data-heading="paper" hidden=""><h2>Paper trading</h2><p>Two independent hypothetical strategies. Balances are not real money.</p></div><div class="calm-note"><strong>Not every opportunity needs a trade.</strong><span>Your paper strategies are experiments. No real orders are placed, and NO TRADE is a useful outcome.</span></div><div class="tag">V8.7 TIME INTELLIGENCE • POLYMARKET US ONLY</div><h1 style="display:none">BTC 15-minute Analyzer</h1><div class="sub">Read-only US probability + EV and outcome-tracking experiment • no trade signals enabled</div><div class="panel view-panel" data-view="data" hidden="" id="datacenter"><div class="tag">DATA CENTER • ONE-CLICK BACKUP</div><h2 style="margin:8px 0">All your research, one download</h2><p class="sub">Download one ZIP with five CSV datasets and a JSON backup. Exporting never deletes your local records.</p><button id="exportall">Export all data (ZIP)</button><p class="sub" id="exportallstatus">Preparing local data counts…</p><p aria-live="polite" class="sub" id="storagehealth" role="status">Checking research storage…</p><p class="sub">No 500-prediction cap. Storage is finite; export ZIP backups regularly. Clearing browser data can erase records.</p><details><summary style="cursor:pointer;color:#a5b4fc">Show individual export buttons</summary><p class="sub">Individual CSV buttons are also available in each research panel below.</p><div id="exportshortcuts"></div></details></div><div class="panel view-panel" data-view="home"><div class="tag">TRADING SIGNAL</div><div class="signal">NO TRADE</div><div class="sub">Experimental probabilities and EV are informational only; NO TRADE remains locked until calibration and settlement validation.</div></div><div class="panel view-panel" data-view="home"><div class="grid"><div><div class="sub">Contract countdown</div><div class="value" id="clock">--:--</div></div><div><div class="sub">Target (US API)</div><div class="value" id="target">—</div></div></div><p class="warn" id="source">Waiting for official US event data…</p><small id="market">—</small><p><a href="https://polymarket.us/" id="marketlink" rel="noopener" target="_blank">Open this market on Polymarket US</a></p></div><div class="panel view-panel" data-view="home"><div class="grid"><div><div class="sub">UP buy quote</div><div class="value" id="up">—</div></div><div><div class="sub">DOWN buy quote</div><div class="value" id="down">—</div></div></div><div class="grid" style="margin-top:12px"><div><div class="sub">UP return if correct</div><div class="value" id="upret">—</div></div><div><div class="sub">DOWN return if correct</div><div class="value" id="downret">—</div></div></div><p class="warn" id="quotestatus">Waiting for verified US quote mapping…</p><small id="quoteage">Last quote update: —</small><p class="sub">Top-of-book indicative prices, before fees and slippage. Return filter: at least 50% potential profit on a winning contract. Quotes require a verified BTC Up/Down instrument and valid US bid/ask. No global Polymarket quotes.</p></div><div class="panel view-panel" data-view="home"><div class="tag">CUSTOM STAKE • HYPOTHETICAL CALCULATOR</div><p class="sub">Choose a quick amount or enter any dollar stake. Uses the latest verified US buy quotes; no orders are placed.</p><div class="quick"><button data-stake="5" type="button">$5</button><button class="selected" data-stake="10" type="button">$10</button><button data-stake="20" type="button">$20</button><button data-stake="50" type="button">$50</button></div><label for="stake">Custom stake (USD)</label><input id="stake" inputmode="decimal" max="1000000" min="0.01" step="any" type="number" value="10"/><p class="warn stakeinfo" id="stakeerror">Example stake • no trade is placed</p><div class="grid"><div><div class="sub">UP winning profit</div><div class="value" id="stakeupwin">—</div></div><div><div class="sub">DOWN winning profit</div><div class="value" id="stakedownwin">—</div></div><div><div class="sub">UP estimated EV</div><div class="value" id="stakeupev">—</div></div><div><div class="sub">DOWN estimated EV</div><div class="value" id="stakedownev">—</div></div></div><p class="warn" id="stakestatus">Waiting for fresh verified quotes…</p><small>Maximum loss if either selected contract loses: <strong id="maxloss">—</strong> (stake only; fees may add to total cost). Profit and EV are before fees, slippage, liquidity constraints, and model error. Positive EV is not a trade recommendation.</small></div><section class="panel view-panel" data-view="home" id="studio-paper-summary"><div class="tag">PAPER STRATEGIES</div><h2>Opening &amp; mid-round</h2><p class="sub">Both strategies continue to record hypothetical decisions while this page is active. See individual balances, entries, and outcomes under Paper trading.</p><button id="view-paper-btn" type="button">View paper portfolios</button></section><section class="panel view-panel" data-view="research" hidden="" id="v87-time-intelligence"><div class="tag">V8.7 • RESEARCH ONLY</div><h2>Time intelligence.</h2><p class="sub">Explore historical results by the contract's opening hour in America/New_York. These are exploratory groups, not trading recommendations. No entry rules or portfolio data are changed.</p><div class="grid"><div><label for="v87source">Dataset</label><select id="v87source"><option value="v81">V8.1 strict-filter decisions</option><option value="v84">V8.4 mid-round paper</option><option value="v85">V8.5 opening paper</option><option value="v79">V7.9 prediction accuracy</option></select></div><div><label for="v87min">Minimum settled entries per hour</label><select id="v87min"><option value="1">Show all (exploratory)</option><option value="10" selected>10+ entries</option><option value="20">20+ entries</option><option value="30">30+ entries</option></select></div></div><p class="sub" id="v87summary">Loading saved research…</p><div style="overflow-x:auto"><table id="v87table" style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left">Hour (ET)</th><th>Settled</th><th>Wins</th><th>Win rate</th><th>Paper P/L</th><th>Max drawdown</th></tr></thead><tbody></tbody></table></div><p class="sub" id="v87coverage"></p><p class="sub">Paper P/L assumes $10 per qualifying V8.1 position or recorded paper stakes for V8.4/V8.5. V7.9 shows directional accuracy and Brier score instead of trade P/L. All quote fills are hypothetical; hours with low counts are especially noisy. Historical best hours are not validated.</p><button id="v87export" type="button">Export hourly research CSV</button></section><div class="panel view-panel" data-view="research" hidden=""><div class="tag">EXPERIMENTAL PROBABILITY &amp; EXPECTED VALUE</div><div class="grid"><div><div class="sub">Estimated UP</div><div class="value" id="pup">—</div></div><div><div class="sub">Estimated DOWN</div><div class="value" id="pdown">—</div></div></div><div class="grid" style="margin-top:12px"><div><div class="sub">UP EV / $10 (baseline)</div><div class="value" id="evup">—</div></div><div><div class="sub">DOWN EV / $10 (baseline)</div><div class="value" id="evdown">—</div></div></div><p class="warn" id="modelstatus">Waiting for sufficient reference history and current verified quotes…</p><small id="volstatus">1-minute return volatility: —</small><p class="sub">Experimental lognormal, zero-drift model based on recent official US 1-minute BRTI candles. EV = $10 × (estimated probability ÷ executable quote − 1), before fees, slippage, liquidity, and model error. These probabilities are uncalibrated, not trade recommendations.</p></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">MODEL VALIDATION • EXPERIMENTAL</div><p class="sub">Compares our saved probability forecasts against the same-time US ask quotes. Historical predictions are never retroactively changed. All calculations use settled snapshots only.</p><div class="grid"><div><div class="sub">Market quote Brier</div><div class="value" id="marketbrier">—</div></div><div><div class="sub">Model vs market</div><div class="value" id="brierdiff">—</div></div><div><div class="sub">Model UP bias</div><div class="value" id="bias">—</div></div><div><div class="sub">Calibration sample</div><div class="value" id="validn">0</div></div></div><p class="warn" id="validationstatus">Waiting for settled observations…</p><div class="sub" id="calibration"></div><small>Market proxy = UP ask / (UP ask + DOWN ask); ask prices include spread. Lower Brier is better. These in-sample summaries do not demonstrate a profitable strategy. No trading signals enabled.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.0 • FAIR VALUE LAB (EXPERIMENTAL)</div><p class="sub">Compares both sides against the uncalibrated V7.9 model. Positive theoretical edge is NOT a verified opportunity or trade recommendation.</p><label for="costcents">Assumed extra entry cost (cents per contract)</label><input id="costcents" max="20" min="0" step="0.5" type="number" value="1"/><label for="minedge">Minimum modeled probability edge (percentage points)</label><input id="minedge" max="50" min="0" step="1" type="number" value="5"/><div class="grid" style="margin-top:12px"><div><div class="sub">UP model fair value</div><div class="value" id="fairup">—</div><small id="edgeup">Edge: —</small></div><div><div class="sub">DOWN model fair value</div><div class="value" id="fairdown">—</div><small id="edgedown">Edge: —</small></div><div><div class="sub">UP cost-adjusted EV / $10</div><div class="value" id="netevup">—</div></div><div><div class="sub">DOWN cost-adjusted EV / $10</div><div class="value" id="netevdown">—</div></div></div><p class="warn" id="fairnotice">Waiting for fresh model and quotes…</p><small>Model probabilities are not independently calibrated fair prices. Assumed cost increases the hypothetical entry price; fees and liquidity may be worse. Neither side is recommended.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.0 • FORWARD PAPER-TEST LEDGER</div><p class="sub">New snapshots only, starting after V8.0 is installed. Records the original favored-side baseline and a separate experimental value filter. No retroactive selection of the first 100 contracts, no actual orders.</p><div class="grid"><div><div class="sub">Forward paper decisions</div><div class="value" id="paperdecisions">0</div></div><div><div class="sub">Settled paper trades</div><div class="value" id="papersettled">0</div></div><div><div class="sub">Value-filter P/L</div><div class="value" id="paperpnl">—</div></div><div><div class="sub">Baseline P/L</div><div class="value" id="paperbaseline">—</div></div></div><p class="warn" id="paperstatus">Waiting for new snapshots…</p><button id="paperexport">Export V8 paper ledger CSV</button><small>Default paper stake $10 per hypothetical position. P/L is calculated at settlement using entry quotes plus assumed extra cost. NO TRADE decisions have zero P/L. Existing V7.9 history is preserved.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.1 • FORWARD RISK AUDIT (READ ONLY)</div><p class="sub">Analyzes the existing V8.0 ledger without changing saved decisions, the probability model, or trade-selection rules. All numbers are simulated, not actual fills.</p><div class="grid"><div><div class="sub">Paper trades / settled decisions</div><div class="value" id="auditcount">—</div></div><div><div class="sub">Selected win rate</div><div class="value" id="auditwin">—</div></div><div><div class="sub">Selected UP / DOWN P&amp;L</div><div class="value" id="auditsides" style="font-size:18px">—</div></div><div><div class="sub">Cost-adjusted edge below threshold</div><div class="value" id="auditthreshold">—</div></div><div><div class="sub">Paper P&amp;L with +1¢ more slippage</div><div class="value" id="auditslip1">—</div></div><div><div class="sub">Paper P&amp;L with +2¢ more slippage</div><div class="value" id="auditslip2">—</div></div></div><p class="warn" id="auditstatus">Waiting for settled forward observations…</p><small>Threshold check compares model probability against recorded entry including assumed cost; V8.0's actual decision filter uses raw ask edge. The slippage scenarios add costs to the already-recorded entries, not to the model's probabilities. P&amp;L excludes other fees and assumes a full $1 payout if correct. No automatic trades.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.1 • FORWARD EXECUTION EVIDENCE (READ ONLY)</div><p class="sub">New contracts only. Logs timing, quote spread, raw/cost-adjusted edge, and an independent strict-edge shadow decision. Does not alter V8.0 decisions, forecasts, or historical rows. Missing liquidity is reported as unknown, never assumed.</p><div class="grid"><div><div class="sub">Audit snapshots</div><div class="value" id="excount">0</div></div><div><div class="sub">Strict-edge paper selections</div><div class="value" id="exstrict">0</div></div><div><div class="sub">Quote/reference receive gap</div><div class="value" id="exgap">—</div></div><div><div class="sub">Last quote spread</div><div class="value" id="exspread">—</div></div></div><p class="warn" id="exstatus">Waiting for new V8.1 snapshots. Existing history is not backfilled.</p><button id="exexport">Export V8.1 execution audit CSV</button><small>Timestamp gap measures local API response receipt times, NOT exchange event-time synchronization. Best quote does not prove depth or fill. Unknown size remains blank. All results hypothetical.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.2 • FORWARD EXIT RESEARCH (READ ONLY)</div><p class="sub">Records post-entry US BBO quotes every successful poll for NEW paper selections. Tests first observed bid-based exits at +20%, +50%, +100% gross return, against official hold-to-settlement. No orders, no verified fills. Quote gaps and unknown depth remain explicit.</p><div class="grid"><div><div class="sub">Tracked new positions</div><div class="value" id="v82positions">0</div></div><div><div class="sub">Recorded quote ticks</div><div class="value" id="v82ticks">0</div></div><div><div class="sub">Depth / executable fills</div><div class="value" id="v82depth">Unknown</div></div><div><div class="sub">Officially settled tracked</div><div class="value" id="v82settled">0</div></div></div><p class="warn" id="v82status">Waiting for future selected trades.</p><button id="v82export">Export V8.2 exit research CSV</button><button id="v82tickexport">Export V8.2 quote ticks CSV</button><small>For UP, indicative sell quote = bestBid. For DOWN, indicative sell quote = 1 − bestAsk, assuming the US LONG/SHORT complement mapping. This is an indicative conversion, not proof of executable SHORT liquidity. Entry assumes V8.0 quote + extra cost; exits use indicative bid and an adjustable research cost fixed at 1¢. Missing bids or unobserved thresholds never count as filled. Browser must remain active. Do not use for live trading.</small></div><div class="panel view-panel" data-view="research" hidden="" id="v83panel"><div class="tag">V8.3 • FROZEN-RULE RESEARCH DASHBOARD</div><h2 style="margin:8px 0">Can the apparent edge survive scrutiny?</h2><p class="sub">Read-only calculations from your existing local V8.0, V8.1, and V8.2 records. No new selections, altered outcomes, optimized parameters, or orders. These are descriptive historical results, not independent validation.</p><div class="grid"><div><div class="sub">V8.0 selected / settled</div><div class="value" id="v83paper">—</div></div><div><div class="sub">V8.0 simulated P/L</div><div class="value" id="v83paperpl">—</div></div><div><div class="sub">Without two biggest winners</div><div class="value" id="v83papertrim">—</div></div><div><div class="sub">V8.1 strict simulated P/L</div><div class="value" id="v83strictpl">—</div></div><div><div class="sub">Strict minus raw (same audit cohort)</div><div class="value" id="v83delta">—</div></div><div><div class="sub">Strict P/L without top two wins</div><div class="value" id="v83stricttrim">—</div></div><div><div class="sub">V8.2 hold P/L</div><div class="value" id="v83hold">—</div></div><div><div class="sub">Positions with observed quote ticks</div><div class="value" id="v83coverage">—</div></div></div><p class="warn" id="v83quality">Reading local execution evidence…</p><div class="sub" id="v83exit"></div><div class="sub" id="v83halves"></div><p class="sub">First/second-half comparisons use chronological settled observations within each dataset. They are NOT a holdout: these records were already visible during strategy development. Any future rule changes must be frozen before testing on genuinely new data.</p><button id="v83refresh" type="button">Refresh research audit</button><button id="v83report" type="button">Download research report (TXT)</button><small>Exit scenarios use first observed indicative bid thresholds and fall back to hold if never triggered. Depth and fills remain unverified. Real-money signal: NO TRADE.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">LATE REVERSAL WATCH • EXPERIMENTAL</div><p class="sub">Monitors the final five minutes for a cheap contract on the currently losing side. Momentum uses official 1-minute BRTI candles, which can lag live market prices. This is not a prediction of an imminent flip.</p><div class="grid"><div><div class="sub">Current losing side</div><div class="value" id="revside">—</div></div><div><div class="sub">Distance to target</div><div class="value" id="revdistance">—</div></div><div><div class="sub">1m / 3m BTC momentum</div><div class="value" id="revmomentum" style="font-size:19px">—</div></div><div><div class="sub">Required pace to target</div><div class="value" id="revpace" style="font-size:19px">—</div></div><div><div class="sub">Losing-side buy quote</div><div class="value" id="revquote">—</div></div><div><div class="sub">Model finish probability</div><div class="value" id="revprob">—</div></div></div><p class="warn" id="revstatus">Waiting for fresh official data…</p><small>WATCH ONLY • NO TRADE. The finish probability is the existing uncalibrated zero-drift model, not a reliable flip forecast. A cheap contract can still expire worthless. No orders placed.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">PREDICTION TRACKING • LOCAL ONLY</div><p class="sub">Automatically saves one snapshot per contract at the first fresh opportunity between 10:00 and 5:00 remaining (ideally near 10:00). Snapshots are not settled results. After expiry, checks the official US settlement endpoint and records only definitive binary settlements. You can still manually mark outcomes. Nothing is sent to our own server.</p><div class="grid"><div><div class="sub">Verified outcomes</div><div class="value" id="scored">0</div></div><div><div class="sub">Brier score (lower is better)</div><div class="value" id="brier">—</div></div></div><p class="warn" id="trackstatus">Waiting for eligible snapshot…</p><p class="warn" id="settlementstatus">Automatic settlement checking: waiting for expired snapshots…</p><button id="checksettlement">Check settlements now</button><button id="snap">Save snapshot now (if model ready)</button><button id="export">Export CSV</button><button id="clearhistory">Delete local history</button><div id="history"></div><small>Do not interpret Brier scores from a small sample as a trading edge. Official API outcomes are distinguished from manually entered outcomes; unresolved contracts remain pending. Each snapshot is a hypothetical forecast, not a trade.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">OFFICIAL REFERENCE FEED</div><div class="grid"><div><div class="sub">BRTI reference (latest candle)</div><div class="value" id="spot">—</div></div><div><div class="sub">Reference status</div><div class="warn" id="refstatus">Checking…</div><small id="refage">Last update: —</small></div></div><small>Official US asset-price history endpoint, not Coinbase spot. Auto-checks every 5 seconds; the returned 1-minute candle may not change on every check and is not necessarily the final settlement average.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">CONNECTION DIAGNOSTICS</div><div class="warn" id="status">Checking official US API…</div><button id="retry">Retry now</button><div id="log"></div><small>If browser access is blocked, we'll need a server-side proxy or GitHub Actions rather than a guessed substitute.</small></div><div class="panel view-panel" data-view="research" hidden=""><label for="slug">Optional: test a specific US event URL or slug</label><input id="slug" placeholder="Paste polymarket.us/event/... URL"/><button id="use">Test this event</button><small>Leave blank to follow the current 15-minute UTC window automatically.</small></div><div class="panel view-panel" data-view="paper" hidden="" id="v84panel"><div class="tag">V8.5 • OPENING VS MID-ROUND PAPER SIGNALS &amp; SIMULATED PORTFOLIO</div><p class="sub">Research only. Continuously checks fresh quotes between 10:00 and 5:00 remaining. Records one hypothetical entry if the strict filter qualifies; otherwise records NO TRADE at the end of the window if valid observations were seen. No brokerage orders, no verified fills, and real-money NO TRADE remains locked.</p><div class="grid"><div><div class="sub">Paper portfolio equity</div><div class="value" id="v84equity">$1,000.00</div></div><div><div class="sub">Available paper cash</div><div class="value" id="v84cash">$1,000.00</div></div><div><div class="sub">Realized paper P/L</div><div class="value" id="v84pnl">+$0.00</div></div><div><div class="sub">Settled / open</div><div class="value" id="v84counts">0 / 0</div></div></div><p class="signal" id="v84signal" style="font-size:24px">PAPER NO TRADE</p><p class="sub" id="v84detail">Waiting for fresh, verified model and quotes.</p><label for="v84stake">Paper stake (USD)</label><input id="v84stake" max="1000" min="0.01" step="0.01" type="number" value="10"/><p class="sub">Automatic mode enabled • rechecks throughout the window; no confirmation required. Stake changes apply only to future paper entries.</p><p class="sub" id="v84status">Watching for fresh quotes in the 10:00–5:00 window. One paper entry per contract.</p><p class="sub">Existing V8.4 first-snapshot decisions are preserved; this version uses a separate continuous-window experiment label. Missed windows are not backfilled. Starting balance $1,000 • stake reserved on automatic paper entry • settlement credits hypothetical payout. Open positions shown at cost (not marked to market). Quote and cost assumptions do not guarantee an executable fill.</p><button id="v84export">Export V8.4 automatic paper portfolio CSV</button><button id="v84reset">Reset ONLY V8.4 paper portfolio (confirmation required)</button><div class="sub" id="v84recent" style="margin-top:12px;overflow-wrap:anywhere">No paper decisions yet.</div></div><div class="panel view-panel" data-view="paper" hidden="" id="v85panel"><div class="tag">V8.5 • OPENING SNAPSHOT EXPERIMENT — PAPER ONLY</div><p class="sub">Independent opening strategy: takes the first verified fresh snapshot in the first 60 seconds of a live BTC 15-minute round. It does not revise its decision. Mid-round V8.4.1 remains unchanged. Both are hypothetical; no actual fills.</p><div class="grid"><div><div class="sub">Opening portfolio equity</div><div class="value" id="v85equity">$1,000.00</div></div><div><div class="sub">Available opening cash</div><div class="value" id="v85cash">$1,000.00</div></div><div><div class="sub">Opening realized P/L</div><div class="value" id="v85pnl">+$0.00</div></div><div><div class="sub">Opening settled / open</div><div class="value" id="v85counts">0 / 0</div></div></div><p class="signal" id="v85signal">WAITING FOR OPENING SNAPSHOT</p><p class="sub" id="v85status">Waiting for a new live round.</p><p class="sub">Opening stake: <strong id="v85stakeLabel">$10.00</strong> (uses the V8.4 paper stake setting for new opening entries). Opening and mid-round each have an independent $1,000 simulation; balances must not be added together. First-snapshot selection differs from continuous-window selection.</p><button id="v85export">Export V8.5 opening paper CSV</button><button id="v85reset">Reset ONLY V8.5 opening portfolio (confirmation required)</button><div class="sub" id="v85recent" style="margin-top:12px;overflow-wrap:anywhere">No opening decisions yet.</div></div></main><script>
+</style></head><body><main><header class="studio-header"><div><div class="studio-brand">chazz labs.</div><div class="studio-kicker">MARKET RESEARCH STUDIO</div></div><span class="mode-pill">● PAPER MODE ONLY</span></header><div class="studio-intro"><h1>Your overview.</h1><p>A quieter place to observe, test, and learn.</p></div><nav aria-label="Dashboard sections" class="studio-nav"><button aria-selected="true" class="navtab" data-tab="home" type="button">Overview</button><button aria-selected="false" class="navtab" data-tab="paper" type="button">Paper trading</button><button aria-selected="false" class="navtab" data-tab="research" type="button">Research lab</button><button aria-selected="false" class="navtab" data-tab="data" type="button">Data center</button><button aria-selected="false" class="navtab" data-tab="v9" type="button">V9 Strategies</button></nav><div class="view-heading" data-heading="data" hidden=""><h2>Data center</h2><p>Back up your local records before making updates.</p></div><div class="view-heading" data-heading="research" hidden=""><h2>Research lab</h2><p>Detailed model evidence, validation, and diagnostics.</p></div><div class="view-heading" data-heading="paper" hidden=""><h2>Paper trading</h2><p>Two independent hypothetical strategies. Balances are not real money.</p></div><div class="calm-note"><strong>Not every opportunity needs a trade.</strong><span>Your paper strategies are experiments. No real orders are placed, and NO TRADE is a useful outcome.</span></div><div class="tag">V8.7 TIME INTELLIGENCE • POLYMARKET US ONLY</div><h1 style="display:none">BTC 15-minute Analyzer</h1><div class="sub">Read-only US probability + EV and outcome-tracking experiment • no trade signals enabled</div><div class="panel view-panel" data-view="data" hidden="" id="datacenter"><div class="tag">DATA CENTER • ONE-CLICK BACKUP</div><h2 style="margin:8px 0">All your research, one download</h2><p class="sub">Download one ZIP with five CSV datasets and a JSON backup. Exporting never deletes your local records.</p><button id="exportall">Export all data (ZIP)</button><p class="sub" id="exportallstatus">Preparing local data counts…</p><p aria-live="polite" class="sub" id="storagehealth" role="status">Checking research storage…</p><p class="sub">No 500-prediction cap. Storage is finite; export ZIP backups regularly. Clearing browser data can erase records.</p><details><summary style="cursor:pointer;color:#a5b4fc">Show individual export buttons</summary><p class="sub">Individual CSV buttons are also available in each research panel below.</p><div id="exportshortcuts"></div></details></div><div class="panel view-panel" data-view="home"><div class="tag">TRADING SIGNAL</div><div class="signal">NO TRADE</div><div class="sub">Experimental probabilities and EV are informational only; NO TRADE remains locked until calibration and settlement validation.</div></div><div class="panel view-panel" data-view="home"><div class="grid"><div><div class="sub">Contract countdown</div><div class="value" id="clock">--:--</div></div><div><div class="sub">Target (US API)</div><div class="value" id="target">—</div></div></div><p class="warn" id="source">Waiting for official US event data…</p><small id="market">—</small><p><a href="https://polymarket.us/" id="marketlink" rel="noopener" target="_blank">Open this market on Polymarket US</a></p></div><div class="panel view-panel" data-view="home"><div class="grid"><div><div class="sub">UP buy quote</div><div class="value" id="up">—</div></div><div><div class="sub">DOWN buy quote</div><div class="value" id="down">—</div></div></div><div class="grid" style="margin-top:12px"><div><div class="sub">UP return if correct</div><div class="value" id="upret">—</div></div><div><div class="sub">DOWN return if correct</div><div class="value" id="downret">—</div></div></div><p class="warn" id="quotestatus">Waiting for verified US quote mapping…</p><small id="quoteage">Last quote update: —</small><p class="sub">Top-of-book indicative prices, before fees and slippage. Return filter: at least 50% potential profit on a winning contract. Quotes require a verified BTC Up/Down instrument and valid US bid/ask. No global Polymarket quotes.</p></div><div class="panel view-panel" data-view="home"><div class="tag">CUSTOM STAKE • HYPOTHETICAL CALCULATOR</div><p class="sub">Choose a quick amount or enter any dollar stake. Uses the latest verified US buy quotes; no orders are placed.</p><div class="quick"><button data-stake="5" type="button">$5</button><button class="selected" data-stake="10" type="button">$10</button><button data-stake="20" type="button">$20</button><button data-stake="50" type="button">$50</button></div><label for="stake">Custom stake (USD)</label><input id="stake" inputmode="decimal" max="1000000" min="0.01" step="any" type="number" value="10"/><p class="warn stakeinfo" id="stakeerror">Example stake • no trade is placed</p><div class="grid"><div><div class="sub">UP winning profit</div><div class="value" id="stakeupwin">—</div></div><div><div class="sub">DOWN winning profit</div><div class="value" id="stakedownwin">—</div></div><div><div class="sub">UP estimated EV</div><div class="value" id="stakeupev">—</div></div><div><div class="sub">DOWN estimated EV</div><div class="value" id="stakedownev">—</div></div></div><p class="warn" id="stakestatus">Waiting for fresh verified quotes…</p><small>Maximum loss if either selected contract loses: <strong id="maxloss">—</strong> (stake only; fees may add to total cost). Profit and EV are before fees, slippage, liquidity constraints, and model error. Positive EV is not a trade recommendation.</small></div><section class="panel view-panel" data-view="home" id="studio-paper-summary"><div class="tag">PAPER STRATEGIES</div><h2>Opening &amp; mid-round</h2><p class="sub">Both strategies continue to record hypothetical decisions while this page is active. See individual balances, entries, and outcomes under Paper trading.</p><button id="view-paper-btn" type="button">View paper portfolios</button></section><section class="panel view-panel" data-view="research" hidden="" id="v87-time-intelligence"><div class="tag">V8.7 • RESEARCH ONLY</div><h2>Time intelligence.</h2><p class="sub">Explore historical results by the contract's opening hour in America/New_York. These are exploratory groups, not trading recommendations. No entry rules or portfolio data are changed.</p><div class="grid"><div><label for="v87source">Dataset</label><select id="v87source"><option value="v81">V8.1 strict-filter decisions</option><option value="v84">V8.4 mid-round paper</option><option value="v85">V8.5 opening paper</option><option value="v79">V7.9 prediction accuracy</option></select></div><div><label for="v87min">Minimum settled entries per hour</label><select id="v87min"><option value="1">Show all (exploratory)</option><option value="10" selected>10+ entries</option><option value="20">20+ entries</option><option value="30">30+ entries</option></select></div></div><p class="sub" id="v87summary">Loading saved research…</p><div style="overflow-x:auto"><table id="v87table" style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left">Hour (ET)</th><th>Settled</th><th>Wins</th><th>Win rate</th><th>Paper P/L</th><th>Max drawdown</th></tr></thead><tbody></tbody></table></div><p class="sub" id="v87coverage"></p><p class="sub">Paper P/L assumes $10 per qualifying V8.1 position or recorded paper stakes for V8.4/V8.5. V7.9 shows directional accuracy and Brier score instead of trade P/L. All quote fills are hypothetical; hours with low counts are especially noisy. Historical best hours are not validated.</p><button id="v87export" type="button">Export hourly research CSV</button></section><div class="panel view-panel" data-view="research" hidden=""><div class="tag">EXPERIMENTAL PROBABILITY &amp; EXPECTED VALUE</div><div class="grid"><div><div class="sub">Estimated UP</div><div class="value" id="pup">—</div></div><div><div class="sub">Estimated DOWN</div><div class="value" id="pdown">—</div></div></div><div class="grid" style="margin-top:12px"><div><div class="sub">UP EV / $10 (baseline)</div><div class="value" id="evup">—</div></div><div><div class="sub">DOWN EV / $10 (baseline)</div><div class="value" id="evdown">—</div></div></div><p class="warn" id="modelstatus">Waiting for sufficient reference history and current verified quotes…</p><small id="volstatus">1-minute return volatility: —</small><p class="sub">Experimental lognormal, zero-drift model based on recent official US 1-minute BRTI candles. EV = $10 × (estimated probability ÷ executable quote − 1), before fees, slippage, liquidity, and model error. These probabilities are uncalibrated, not trade recommendations.</p></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">MODEL VALIDATION • EXPERIMENTAL</div><p class="sub">Compares our saved probability forecasts against the same-time US ask quotes. Historical predictions are never retroactively changed. All calculations use settled snapshots only.</p><div class="grid"><div><div class="sub">Market quote Brier</div><div class="value" id="marketbrier">—</div></div><div><div class="sub">Model vs market</div><div class="value" id="brierdiff">—</div></div><div><div class="sub">Model UP bias</div><div class="value" id="bias">—</div></div><div><div class="sub">Calibration sample</div><div class="value" id="validn">0</div></div></div><p class="warn" id="validationstatus">Waiting for settled observations…</p><div class="sub" id="calibration"></div><small>Market proxy = UP ask / (UP ask + DOWN ask); ask prices include spread. Lower Brier is better. These in-sample summaries do not demonstrate a profitable strategy. No trading signals enabled.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.0 • FAIR VALUE LAB (EXPERIMENTAL)</div><p class="sub">Compares both sides against the uncalibrated V7.9 model. Positive theoretical edge is NOT a verified opportunity or trade recommendation.</p><label for="costcents">Assumed extra entry cost (cents per contract)</label><input id="costcents" max="20" min="0" step="0.5" type="number" value="1"/><label for="minedge">Minimum modeled probability edge (percentage points)</label><input id="minedge" max="50" min="0" step="1" type="number" value="5"/><div class="grid" style="margin-top:12px"><div><div class="sub">UP model fair value</div><div class="value" id="fairup">—</div><small id="edgeup">Edge: —</small></div><div><div class="sub">DOWN model fair value</div><div class="value" id="fairdown">—</div><small id="edgedown">Edge: —</small></div><div><div class="sub">UP cost-adjusted EV / $10</div><div class="value" id="netevup">—</div></div><div><div class="sub">DOWN cost-adjusted EV / $10</div><div class="value" id="netevdown">—</div></div></div><p class="warn" id="fairnotice">Waiting for fresh model and quotes…</p><small>Model probabilities are not independently calibrated fair prices. Assumed cost increases the hypothetical entry price; fees and liquidity may be worse. Neither side is recommended.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.0 • FORWARD PAPER-TEST LEDGER</div><p class="sub">New snapshots only, starting after V8.0 is installed. Records the original favored-side baseline and a separate experimental value filter. No retroactive selection of the first 100 contracts, no actual orders.</p><div class="grid"><div><div class="sub">Forward paper decisions</div><div class="value" id="paperdecisions">0</div></div><div><div class="sub">Settled paper trades</div><div class="value" id="papersettled">0</div></div><div><div class="sub">Value-filter P/L</div><div class="value" id="paperpnl">—</div></div><div><div class="sub">Baseline P/L</div><div class="value" id="paperbaseline">—</div></div></div><p class="warn" id="paperstatus">Waiting for new snapshots…</p><button id="paperexport">Export V8 paper ledger CSV</button><small>Default paper stake $10 per hypothetical position. P/L is calculated at settlement using entry quotes plus assumed extra cost. NO TRADE decisions have zero P/L. Existing V7.9 history is preserved.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.1 • FORWARD RISK AUDIT (READ ONLY)</div><p class="sub">Analyzes the existing V8.0 ledger without changing saved decisions, the probability model, or trade-selection rules. All numbers are simulated, not actual fills.</p><div class="grid"><div><div class="sub">Paper trades / settled decisions</div><div class="value" id="auditcount">—</div></div><div><div class="sub">Selected win rate</div><div class="value" id="auditwin">—</div></div><div><div class="sub">Selected UP / DOWN P&amp;L</div><div class="value" id="auditsides" style="font-size:18px">—</div></div><div><div class="sub">Cost-adjusted edge below threshold</div><div class="value" id="auditthreshold">—</div></div><div><div class="sub">Paper P&amp;L with +1¢ more slippage</div><div class="value" id="auditslip1">—</div></div><div><div class="sub">Paper P&amp;L with +2¢ more slippage</div><div class="value" id="auditslip2">—</div></div></div><p class="warn" id="auditstatus">Waiting for settled forward observations…</p><small>Threshold check compares model probability against recorded entry including assumed cost; V8.0's actual decision filter uses raw ask edge. The slippage scenarios add costs to the already-recorded entries, not to the model's probabilities. P&amp;L excludes other fees and assumes a full $1 payout if correct. No automatic trades.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.1 • FORWARD EXECUTION EVIDENCE (READ ONLY)</div><p class="sub">New contracts only. Logs timing, quote spread, raw/cost-adjusted edge, and an independent strict-edge shadow decision. Does not alter V8.0 decisions, forecasts, or historical rows. Missing liquidity is reported as unknown, never assumed.</p><div class="grid"><div><div class="sub">Audit snapshots</div><div class="value" id="excount">0</div></div><div><div class="sub">Strict-edge paper selections</div><div class="value" id="exstrict">0</div></div><div><div class="sub">Quote/reference receive gap</div><div class="value" id="exgap">—</div></div><div><div class="sub">Last quote spread</div><div class="value" id="exspread">—</div></div></div><p class="warn" id="exstatus">Waiting for new V8.1 snapshots. Existing history is not backfilled.</p><button id="exexport">Export V8.1 execution audit CSV</button><small>Timestamp gap measures local API response receipt times, NOT exchange event-time synchronization. Best quote does not prove depth or fill. Unknown size remains blank. All results hypothetical.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">V8.2 • FORWARD EXIT RESEARCH (READ ONLY)</div><p class="sub">Records post-entry US BBO quotes every successful poll for NEW paper selections. Tests first observed bid-based exits at +20%, +50%, +100% gross return, against official hold-to-settlement. No orders, no verified fills. Quote gaps and unknown depth remain explicit.</p><div class="grid"><div><div class="sub">Tracked new positions</div><div class="value" id="v82positions">0</div></div><div><div class="sub">Recorded quote ticks</div><div class="value" id="v82ticks">0</div></div><div><div class="sub">Depth / executable fills</div><div class="value" id="v82depth">Unknown</div></div><div><div class="sub">Officially settled tracked</div><div class="value" id="v82settled">0</div></div></div><p class="warn" id="v82status">Waiting for future selected trades.</p><button id="v82export">Export V8.2 exit research CSV</button><button id="v82tickexport">Export V8.2 quote ticks CSV</button><small>For UP, indicative sell quote = bestBid. For DOWN, indicative sell quote = 1 − bestAsk, assuming the US LONG/SHORT complement mapping. This is an indicative conversion, not proof of executable SHORT liquidity. Entry assumes V8.0 quote + extra cost; exits use indicative bid and an adjustable research cost fixed at 1¢. Missing bids or unobserved thresholds never count as filled. Browser must remain active. Do not use for live trading.</small></div><div class="panel view-panel" data-view="research" hidden="" id="v83panel"><div class="tag">V8.3 • FROZEN-RULE RESEARCH DASHBOARD</div><h2 style="margin:8px 0">Can the apparent edge survive scrutiny?</h2><p class="sub">Read-only calculations from your existing local V8.0, V8.1, and V8.2 records. No new selections, altered outcomes, optimized parameters, or orders. These are descriptive historical results, not independent validation.</p><div class="grid"><div><div class="sub">V8.0 selected / settled</div><div class="value" id="v83paper">—</div></div><div><div class="sub">V8.0 simulated P/L</div><div class="value" id="v83paperpl">—</div></div><div><div class="sub">Without two biggest winners</div><div class="value" id="v83papertrim">—</div></div><div><div class="sub">V8.1 strict simulated P/L</div><div class="value" id="v83strictpl">—</div></div><div><div class="sub">Strict minus raw (same audit cohort)</div><div class="value" id="v83delta">—</div></div><div><div class="sub">Strict P/L without top two wins</div><div class="value" id="v83stricttrim">—</div></div><div><div class="sub">V8.2 hold P/L</div><div class="value" id="v83hold">—</div></div><div><div class="sub">Positions with observed quote ticks</div><div class="value" id="v83coverage">—</div></div></div><p class="warn" id="v83quality">Reading local execution evidence…</p><div class="sub" id="v83exit"></div><div class="sub" id="v83halves"></div><p class="sub">First/second-half comparisons use chronological settled observations within each dataset. They are NOT a holdout: these records were already visible during strategy development. Any future rule changes must be frozen before testing on genuinely new data.</p><button id="v83refresh" type="button">Refresh research audit</button><button id="v83report" type="button">Download research report (TXT)</button><small>Exit scenarios use first observed indicative bid thresholds and fall back to hold if never triggered. Depth and fills remain unverified. Real-money signal: NO TRADE.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">LATE REVERSAL WATCH • EXPERIMENTAL</div><p class="sub">Monitors the final five minutes for a cheap contract on the currently losing side. Momentum uses official 1-minute BRTI candles, which can lag live market prices. This is not a prediction of an imminent flip.</p><div class="grid"><div><div class="sub">Current losing side</div><div class="value" id="revside">—</div></div><div><div class="sub">Distance to target</div><div class="value" id="revdistance">—</div></div><div><div class="sub">1m / 3m BTC momentum</div><div class="value" id="revmomentum" style="font-size:19px">—</div></div><div><div class="sub">Required pace to target</div><div class="value" id="revpace" style="font-size:19px">—</div></div><div><div class="sub">Losing-side buy quote</div><div class="value" id="revquote">—</div></div><div><div class="sub">Model finish probability</div><div class="value" id="revprob">—</div></div></div><p class="warn" id="revstatus">Waiting for fresh official data…</p><small>WATCH ONLY • NO TRADE. The finish probability is the existing uncalibrated zero-drift model, not a reliable flip forecast. A cheap contract can still expire worthless. No orders placed.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">PREDICTION TRACKING • LOCAL ONLY</div><p class="sub">Automatically saves one snapshot per contract at the first fresh opportunity between 10:00 and 5:00 remaining (ideally near 10:00). Snapshots are not settled results. After expiry, checks the official US settlement endpoint and records only definitive binary settlements. You can still manually mark outcomes. Nothing is sent to our own server.</p><div class="grid"><div><div class="sub">Verified outcomes</div><div class="value" id="scored">0</div></div><div><div class="sub">Brier score (lower is better)</div><div class="value" id="brier">—</div></div></div><p class="warn" id="trackstatus">Waiting for eligible snapshot…</p><p class="warn" id="settlementstatus">Automatic settlement checking: waiting for expired snapshots…</p><button id="checksettlement">Check settlements now</button><button id="snap">Save snapshot now (if model ready)</button><button id="export">Export CSV</button><button id="clearhistory">Delete local history</button><div id="history"></div><small>Do not interpret Brier scores from a small sample as a trading edge. Official API outcomes are distinguished from manually entered outcomes; unresolved contracts remain pending. Each snapshot is a hypothetical forecast, not a trade.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">OFFICIAL REFERENCE FEED</div><div class="grid"><div><div class="sub">BRTI reference (latest candle)</div><div class="value" id="spot">—</div></div><div><div class="sub">Reference status</div><div class="warn" id="refstatus">Checking…</div><small id="refage">Last update: —</small></div></div><small>Official US asset-price history endpoint, not Coinbase spot. Auto-checks every 5 seconds; the returned 1-minute candle may not change on every check and is not necessarily the final settlement average.</small></div><div class="panel view-panel" data-view="research" hidden=""><div class="tag">CONNECTION DIAGNOSTICS</div><div class="warn" id="status">Checking official US API…</div><button id="retry">Retry now</button><div id="log"></div><small>If browser access is blocked, we'll need a server-side proxy or GitHub Actions rather than a guessed substitute.</small></div><div class="panel view-panel" data-view="research" hidden=""><label for="slug">Optional: test a specific US event URL or slug</label><input id="slug" placeholder="Paste polymarket.us/event/... URL"/><button id="use">Test this event</button><small>Leave blank to follow the current 15-minute UTC window automatically.</small></div><div class="panel view-panel" data-view="paper" hidden="" id="v84panel"><div class="tag">V8.5 • OPENING VS MID-ROUND PAPER SIGNALS &amp; SIMULATED PORTFOLIO</div><p class="sub">Research only. Continuously checks fresh quotes between 10:00 and 5:00 remaining. Records one hypothetical entry if the strict filter qualifies; otherwise records NO TRADE at the end of the window if valid observations were seen. No brokerage orders, no verified fills, and real-money NO TRADE remains locked.</p><div class="grid"><div><div class="sub">Paper portfolio equity</div><div class="value" id="v84equity">$1,000.00</div></div><div><div class="sub">Available paper cash</div><div class="value" id="v84cash">$1,000.00</div></div><div><div class="sub">Realized paper P/L</div><div class="value" id="v84pnl">+$0.00</div></div><div><div class="sub">Settled / open</div><div class="value" id="v84counts">0 / 0</div></div></div><p class="signal" id="v84signal" style="font-size:24px">PAPER NO TRADE</p><p class="sub" id="v84detail">Waiting for fresh, verified model and quotes.</p><label for="v84stake">Paper stake (USD)</label><input id="v84stake" max="1000" min="0.01" step="0.01" type="number" value="10"/><p class="sub">Automatic mode enabled • rechecks throughout the window; no confirmation required. Stake changes apply only to future paper entries.</p><p class="sub" id="v84status">Watching for fresh quotes in the 10:00–5:00 window. One paper entry per contract.</p><p class="sub">Existing V8.4 first-snapshot decisions are preserved; this version uses a separate continuous-window experiment label. Missed windows are not backfilled. Starting balance $1,000 • stake reserved on automatic paper entry • settlement credits hypothetical payout. Open positions shown at cost (not marked to market). Quote and cost assumptions do not guarantee an executable fill.</p><button id="v84export">Export V8.4 automatic paper portfolio CSV</button><button id="v84reset">Reset ONLY V8.4 paper portfolio (confirmation required)</button><div class="sub" id="v84recent" style="margin-top:12px;overflow-wrap:anywhere">No paper decisions yet.</div></div><div class="panel view-panel" data-view="paper" hidden="" id="v85panel"><div class="tag">V8.5 • OPENING SNAPSHOT EXPERIMENT — PAPER ONLY</div><p class="sub">Independent opening strategy: takes the first verified fresh snapshot in the first 60 seconds of a live BTC 15-minute round. It does not revise its decision. Mid-round V8.4.1 remains unchanged. Both are hypothetical; no actual fills.</p><div class="grid"><div><div class="sub">Opening portfolio equity</div><div class="value" id="v85equity">$1,000.00</div></div><div><div class="sub">Available opening cash</div><div class="value" id="v85cash">$1,000.00</div></div><div><div class="sub">Opening realized P/L</div><div class="value" id="v85pnl">+$0.00</div></div><div><div class="sub">Opening settled / open</div><div class="value" id="v85counts">0 / 0</div></div></div><p class="signal" id="v85signal">WAITING FOR OPENING SNAPSHOT</p><p class="sub" id="v85status">Waiting for a new live round.</p><p class="sub">Opening stake: <strong id="v85stakeLabel">$10.00</strong> (uses the V8.4 paper stake setting for new opening entries). Opening and mid-round each have an independent $1,000 simulation; balances must not be added together. First-snapshot selection differs from continuous-window selection.</p><button id="v85export">Export V8.5 opening paper CSV</button><button id="v85reset">Reset ONLY V8.5 opening portfolio (confirmation required)</button><div class="sub" id="v85recent" style="margin-top:12px;overflow-wrap:anywhere">No opening decisions yet.</div></div><section class="panel view-panel" data-view="v9" hidden id="v9dashboard"><div class="tag">V9 • FORWARD EXPERIMENT • PAPER ONLY</div><h2>Strategy Intelligence</h2><p class="sub">Five independent $1,000 portfolios. Fixed $10 stake plus assumed fees. First 500 new base signals; historical alerts excluded.</p><label for="v9file">Import complete cloud research JSON</label><input id="v9file" type="file" accept=".json,application/json"><p id="v9status" role="status" aria-live="polite">No cloud export loaded. Import a complete V9 export including D1 follow-ups.</p><progress id="v9progress" max="500" value="0" style="width:100%;accent-color:#54735d"></progress><div class="value" id="v9count">— / 500</div><p class="sub" id="v9coverage"></p><div id="v9cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px"></div><button id="v9download" disabled>Download portfolio results (JSON)</button><p class="sub">Balances and drawdown are realized-only; pending positions are reserved at cost. Fees shown are for closed trades. Early exits use observed indicative bids, not verified fills. Fee coefficient 0.117 is an assumption. Import is local to this tab, not automatically refreshed or saved. No token required here. NO TRADE remains locked.</p></section></main><script>
 const API='https://gateway.polymarket.us';const $=id=>document.getElementById(id);let override='',active='',windowEnd=0,runId=0,refBusy=false,lastRefSuccess=0,lastRefTimestamp=0,quoteBusy=false,lastQuoteSuccess=0,quoteMarket=null,marketVerified=false,refPrice=NaN,refCandleTime=0,sigmaMinute=NaN,upQuote=NaN,downQuote=NaN,verifiedTarget=NaN,lastForecast=null;
 function slugForNow(){let d=new Date(Math.floor(Date.now()/900000)*900000);return 'btc-updown-15m-'+d.toISOString().slice(0,16).replace('T','-').replace(':','')+'z'}
 function fmt(v){return Number.isFinite(v)?'$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'—'}
@@ -612,4 +612,406 @@ setInterval(()=>{v85AutoDecision();v85Render()},2000);setInterval(v85CheckSettle
  $('v87export').addEventListener('click',()=>{render();const cols=['hour','settled','wins','winRate','pnl','brier','maxDrawdown','meetsMinimum'];const csv=[cols.join(','),...exportRows.map(x=>cols.map(k=>JSON.stringify(x[k])).join(','))].join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv'})),a=document.createElement('a');a.href=url;a.download='chazz-labs-v87-hourly-research.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
  render();setInterval(render,60000);
 })();
-</script></body></html>
+</script><script>(function(){
+const V9_CONFIG = Object.freeze({
+  experiment: "v9-forward-001",
+  mode: "PAPER ONLY",
+  startingBalance: 1000,
+  stake: 10,
+  targetSignals: 500,
+  assumedFeeCoefficient: 0.117,
+
+  portfolios: Object.freeze({
+    A: Object.freeze({
+      name: "Control"
+    }),
+
+    B: Object.freeze({
+      name: "Sweet Spot",
+      minAsk: 0.41,
+      maxAsk: 0.50
+    }),
+
+    C: Object.freeze({
+      name: "Early Exit",
+      profitTarget: 0.25
+    }),
+
+    D: Object.freeze({
+      name: "DOWN Only",
+      side: "DOWN"
+    }),
+
+    E: Object.freeze({
+      name: "After Hours",
+      timezone: "America/New_York",
+      excludedStartHour: 8,
+      excludedEndHour: 17
+    })
+  })
+});
+function evaluateV9Portfolios(records) {
+  const alerts = records
+    .filter(r =>
+      r.type === "alert" &&
+      r.experiment === V9_CONFIG.experiment
+    )
+    .sort((a, b) =>
+      Date.parse(a.checkedAt) -
+      Date.parse(b.checkedAt) ||
+      a.marketSlug.localeCompare(b.marketSlug)
+    );
+
+  const uniqueAlerts = [
+    ...new Map(
+      alerts.map(a => [a.marketSlug, a])
+    ).values()
+  ];
+
+  const signals = uniqueAlerts.slice(
+    0, V9_CONFIG.targetSignals
+  );
+
+  const followups = new Map();
+  const settlements = new Map();
+
+  for (const record of records) {
+    if (record.type === "followup") {
+      if (!followups.has(record.marketSlug)) {
+        followups.set(record.marketSlug, []);
+      }
+
+      followups.get(record.marketSlug).push(record);
+    }
+
+    if (record.type === "settlement") {
+      settlements.set(record.marketSlug, record);
+    }
+  }
+
+  const portfolios = {};
+
+  for (const [id, config] of Object.entries(
+    V9_CONFIG.portfolios
+  )) {
+    let cash = V9_CONFIG.startingBalance;
+    let netPnL = 0;
+    let totalFees = 0;
+    let wins = 0;
+    let losses = 0;
+    let breakeven = 0;
+    let skipped = 0;
+    let insufficientFunds = 0;
+    let invalid = 0;
+    let peak = Number(cash);
+    let maxDrawdown = 0;
+
+    const trades = [];
+    let open = [];
+
+    function closeThrough(time) {
+      const closing = open
+        .filter(p =>
+          p.result.status === "CLOSED" &&
+          Date.parse(p.result.exitAt) <= time
+        )
+        .sort((a, b) =>
+          Date.parse(a.result.exitAt) -
+          Date.parse(b.result.exitAt)
+        );
+
+      for (const position of closing) {
+        const result = position.result;
+
+        cash += result.shares * result.exitPrice
+          - result.exitFee;
+
+        netPnL += result.netPnL;
+        totalFees += result.totalFees;
+
+        if (result.netPnL > 0) wins++;
+        else if (result.netPnL < 0) losses++;
+        else breakeven++;
+
+        trades.push({
+          marketSlug: position.marketSlug,
+          ...result
+        });
+
+        open = open.filter(p => p !== position);
+
+        const equity =
+          V9_CONFIG.startingBalance + netPnL;
+
+        peak = Math.max(peak, equity);
+
+        maxDrawdown = Math.max(
+          maxDrawdown, peak - equity
+        );
+      }
+    }
+
+    for (const alert of signals) {
+      const entryTime = Date.parse(alert.recordedAt);
+
+      if (
+        !Number.isFinite(entryTime) ||
+        !Number.isFinite(alert.ask) ||
+        alert.ask <= 0 ||
+        alert.ask >= 1 ||
+        !["UP", "DOWN"].includes(alert.side)
+      ) {
+        invalid++;
+        continue;
+      }
+
+      closeThrough(entryTime);
+
+      if (!alert.portfolioEligibility?.[id]) {
+        skipped++;
+        continue;
+      }
+
+      const entryFee =
+        V9_CONFIG.stake *
+        V9_CONFIG.assumedFeeCoefficient *
+        (1 - alert.ask);
+
+      const committed = V9_CONFIG.stake + entryFee;
+
+      if (cash < committed) {
+        insufficientFunds++;
+        continue;
+      }
+
+      const result = resolveV9Exit(
+        alert,
+        followups.get(alert.marketSlug) || [],
+        settlements.get(alert.marketSlug),
+        id
+      );
+
+      if (result.status === "INVALID") {
+        invalid++;
+        continue;
+      }
+
+      cash -= committed;
+
+      open.push({
+        marketSlug: alert.marketSlug,
+        committed,
+        result
+      });
+    }
+
+    closeThrough(Date.now());
+
+    const closed = wins + losses + breakeven;
+
+    const committedCapital = open.reduce(
+      (sum, p) => sum + p.committed, 0
+    );
+
+    portfolios[id] = {
+      name: config.name,
+      startingBalance: V9_CONFIG.startingBalance,
+      balance: V9_CONFIG.startingBalance + netPnL,
+      availableCash: cash,
+      committedCapital,
+      netPnL,
+      totalFees,
+      closedTrades: closed,
+      pendingTrades: open.length,
+      wins,
+      losses,
+      breakeven,
+      skipped,
+      invalid,
+      insufficientFunds,
+      winRate: closed ? wins / closed * 100 : null,
+      maxDrawdown,
+      returnPct:
+        netPnL / V9_CONFIG.startingBalance * 100,
+      trades
+    };
+  }
+
+  return {
+    experiment: V9_CONFIG.experiment,
+    mode: V9_CONFIG.mode,
+    signalsCollected: signals.length,
+    targetSignals: V9_CONFIG.targetSignals,
+    collectionComplete:
+      signals.length >= V9_CONFIG.targetSignals,
+    portfolios
+  };
+}
+function resolveV9Exit(alert, followups, settlement, portfolioId) {
+  if (!alert.portfolioEligibility?.[portfolioId]) {
+    return { status: "SKIPPED" };
+  }
+
+  const entryTime = Date.parse(alert.recordedAt);
+
+  const expiryTime =
+  (Math.floor(Date.parse(alert.checkedAt) / 900000) + 1) * 900000;
+
+  if (!Number.isFinite(entryTime)) {
+    return { status: "INVALID" };
+  }
+
+  if (portfolioId === "C") {
+    const targetBid =
+      alert.ask * (1 + V9_CONFIG.portfolios.C.profitTarget);
+
+    const validQuotes = followups
+      .filter(q =>
+        q.marketSlug === alert.marketSlug &&
+        q.side === alert.side &&
+        q.alertCheckedAt === alert.checkedAt &&
+        Date.parse(q.observedAt) > entryTime &&
+        Date.parse(q.observedAt) < expiryTime &&
+        Number.isFinite(q.bid) &&
+        q.bid > 0 &&
+        q.bid < 1
+      )
+      .sort((a, b) =>
+        Date.parse(a.observedAt) -
+        Date.parse(b.observedAt)
+      );
+
+    const exitQuote = validQuotes.find(
+      q => q.bid >= targetBid
+    );
+
+    if (exitQuote) {
+      return {
+        status: "CLOSED",
+        reason: "PROFIT_TARGET",
+        exitAt: exitQuote.observedAt,
+        ...calculateV9Trade(
+          alert.ask,
+          exitQuote.bid,
+          false
+        )
+      };
+    }
+  }
+
+  if (
+  !settlement ||
+  settlement.marketSlug !== alert.marketSlug ||
+  settlement.source !== "polymarket-us" ||
+  settlement.trackingVersion !== "v9-settlement-v1" ||
+  ![0, 1].includes(settlement.settlement) ||
+  !Number.isFinite(alert.priceToBeat) ||
+  Math.abs(settlement.priceToBeat - alert.priceToBeat) > 0.000001 ||
+  !Number.isFinite(settlement.priceToBeat) ||
+  !Number.isFinite(Date.parse(settlement.verifiedAt))
+) {
+  return { status: "PENDING" };
+}
+
+  const winner =
+    settlement.settlement === 1 ? "UP" : "DOWN";
+
+  const exitPrice = winner === alert.side ? 1 : 0;
+
+  return {
+    status: "CLOSED",
+    reason: "SETTLEMENT",
+    exitAt: new Date(
+  Math.max(
+    expiryTime,
+    Date.parse(settlement.verifiedAt)
+  )
+).toISOString(),
+    ...calculateV9Trade(
+      alert.ask,
+      exitPrice,
+      true
+    )
+  };
+}
+function calculateV9Trade(
+  entryAsk,
+  exitPrice,
+  isSettlement
+) {
+  const stake = V9_CONFIG.stake;
+  const coefficient = V9_CONFIG.assumedFeeCoefficient;
+
+  if (
+    !Number.isFinite(entryAsk) ||
+    !Number.isFinite(exitPrice) ||
+    entryAsk <= 0 ||
+    entryAsk >= 1 ||
+    exitPrice < 0 ||
+    exitPrice > 1
+  ) {
+    throw new Error("Invalid paper trade prices");
+  }
+
+  const entryFeePerShare =
+    coefficient * entryAsk * (1 - entryAsk);
+
+  const shares = stake / entryAsk;
+
+  const entryFee = shares * entryFeePerShare;
+
+  const exitFee = isSettlement
+    ? 0
+    : shares * coefficient * exitPrice * (1 - exitPrice);
+
+  const grossProceeds = shares * exitPrice;
+
+  const grossPnL = grossProceeds - stake;
+
+  const totalFees = entryFee + exitFee;
+
+  const netPnL = grossPnL - totalFees;
+
+  return {
+    stake,
+    shares,
+    entryAsk,
+    exitPrice,
+    entryFee,
+    exitFee,
+    totalFees,
+    grossPnL,
+    netPnL,
+    returnPct: netPnL / (stake + entryFee) * 100
+  };
+}
+
+const $9=id=>document.getElementById(id);
+const cloudBox=document.createElement('section');cloudBox.style.cssText='padding:15px;border:1px solid var(--line);border-radius:14px;margin:12px 0';
+cloudBox.innerHTML=`<h3>V9.1 · Private cloud dashboard</h3><p>Cloud research continues when this page is closed. Enter your dashboard token to connect. Paper only.</p><label for="v91token">Dashboard token</label><input id="v91token" type="password" autocomplete="off" style="width:100%;margin:8px 0"><div style="display:flex;gap:8px;flex-wrap:wrap"><button id="v91connect">Connect</button><button id="v91refresh">Refresh</button><button id="v91disconnect">Disconnect</button></div><p id="v91status" role="status">Disconnected</p><small>Refreshes every 60 seconds while connected. Server reports refresh approximately every five minutes. Token stays in page memory only.</small>`;
+$9('v9file').closest('label')?.before(cloudBox);if(!cloudBox.isConnected)$9('v9file').before(cloudBox);
+let cloudToken='',cloudEpoch=0,cloudBusy=false;
+function stopCloud(){cloudEpoch++;cloudToken='';cloudBusy=false;$9('v91token').value='';$9('v91status').textContent='Disconnected';report=null;$9('v9download').disabled=true;$9('v9cards').replaceChildren();$9('v9count').textContent='— / 500';$9('v9progress').value=0;$9('v9coverage').textContent='';$9('v9status').textContent='No active report.';}
+async function refreshCloud(){if(!cloudToken||cloudBusy)return;const epoch=cloudEpoch;cloudBusy=true;try{const response=await fetch('https://chazz-labs-alerts.superi00024.workers.dev/v9-dashboard',{headers:{'X-Dashboard-Token':cloudToken},cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(15000)});if(epoch!==cloudEpoch)return;if(response.status===401){stopCloud();$9('v91status').textContent='Unauthorized. Check your dashboard token.';return;}if(!response.ok)throw Error('HTTP '+response.status);const r=await response.json();if(epoch!==cloudEpoch)return;if(r.authenticated!==true||r.experiment!=='v9-forward-001'||r.mode!=='PAPER ONLY'||!r.portfolios||!['A','B','C','D','E'].every(k=>r.portfolios[k])||!Number.isFinite(Date.parse(r.generatedAt)))throw Error('Unexpected dashboard response');render9(r);report=r;$9('v9download').disabled=false;$9('v9coverage').textContent='Cloud records: '+r.dataCounts.alerts+' alerts · '+r.dataCounts.settlements+' settlements · '+r.dataCounts.followups+' follow-up quotes. Quote coverage and fills are not guaranteed.';$9('v9status').textContent='Cloud report · '+(r.collectionComplete?'Collection complete':'Forward collection in progress');const age=Math.max(0,Math.floor((Date.now()-Date.parse(r.generatedAt))/1000));$9('v91status').textContent=(r.stale||age>600?'STALE report':'Connected')+' · Generated '+new Date(r.generatedAt).toLocaleString()+' · '+age+'s old';}catch(e){if(epoch===cloudEpoch)$9('v91status').textContent='Refresh failed: '+e.message+' · Any displayed cloud report may be outdated.';}finally{if(epoch===cloudEpoch)cloudBusy=false;}}
+$9('v91connect').addEventListener('click',()=>{const token=$9('v91token').value.trim();if(!token){$9('v91status').textContent='Enter your dashboard token.';return;}stopCloud();generation++;cloudToken=token;$9('v91status').textContent='Connecting…';refreshCloud();});
+$9('v91refresh').addEventListener('click',refreshCloud);$9('v91disconnect').addEventListener('click',()=>{generation++;stopCloud();});setInterval(refreshCloud,60000);
+
+let report=null, generation=0;
+const money9=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const rules={A:'All signals · hold',B:'41–50¢ · hold',C:'25% gross target · otherwise hold',D:'DOWN only · hold',E:'Outside 08:00–17:00 ET · hold'};
+function render9(r){
+ $9('v9progress').value=r.signalsCollected;$9('v9count').textContent=r.signalsCollected+' / '+r.targetSignals;
+ $9('v9cards').replaceChildren();
+ for(const [id,p] of Object.entries(r.portfolios)){
+ const card=document.createElement('article');card.style.cssText='border:1px solid var(--line);border-radius:14px;padding:15px';
+ const title=document.createElement('h3');title.textContent=id+' — '+p.name;title.style.margin='0';card.append(title);
+ const rule=document.createElement('small');rule.textContent=rules[id];card.append(rule);
+ const value=document.createElement('div');value.className='value '+(p.netPnL>0?'green':p.netPnL<0?'red':'');value.textContent=money9(p.netPnL);card.append(value);
+ const rows=[['Realized balance',money9(p.balance)],['Return',p.returnPct.toFixed(2)+'%'],['Closed / pending',p.closedTrades+' / '+p.pendingTrades],['Wins / losses / even',[p.wins,p.losses,p.breakeven].join(' / ')],['Net win rate',p.winRate===null?'—':p.winRate.toFixed(1)+'%'],['Realized max drawdown',money9(p.maxDrawdown)],['Closed fees',money9(p.totalFees)],['Available cash',money9(p.availableCash)],['Committed capital',money9(p.committedCapital)],['Skipped / invalid / no funds',[p.skipped,p.invalid,p.insufficientFunds].join(' / ')]];
+ for(const [label,val] of rows){const line=document.createElement('div');line.style.cssText='display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:4px 0';const a=document.createElement('span'),b=document.createElement('strong');a.textContent=label;b.textContent=val;line.append(a,b);card.append(line)}$9('v9cards').append(card);
+ }
+}
+$9('v9file').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;stopCloud();const seq=++generation;report=null;$9('v9download').disabled=true;$9('v9cards').replaceChildren();$9('v9count').textContent='— / 500';$9('v9progress').value=0;$9('v9coverage').textContent='';try{const data=JSON.parse((await file.text()).replace(/^\uFEFF/,''));if(seq!==generation)return;if(data.complete!==true||!Array.isArray(data.records)||data.count!==data.records.length)throw Error('Incomplete or invalid export. Re-export all research pages.');const records=data.records;if(records.some(r=>!r||typeof r!=='object'))throw Error('Invalid record');const keys=records.map(r=>r.key);if(keys.some(k=>typeof k!=='string'||!k)||new Set(keys).size!==keys.length)throw Error('Missing or duplicate record keys');const alerts=records.filter(r=>r.type==='alert'&&r.experiment===V9_CONFIG.experiment);if(alerts.some(a=>typeof a.marketSlug!=='string'||!a.marketSlug||!Number.isFinite(Date.parse(a.checkedAt))||!Number.isFinite(Date.parse(a.recordedAt))||Date.parse(a.recordedAt)<Date.parse(a.checkedAt)||Math.floor(Date.parse(a.recordedAt)/900000)!==Math.floor(Date.parse(a.checkedAt)/900000)||!a.portfolioEligibility||Object.keys(V9_CONFIG.portfolios).some(k=>typeof a.portfolioEligibility[k]!=='boolean')))throw Error('Invalid V9 alert metadata');const r=evaluateV9Portfolios(records);render9(r);const d1=records.filter(x=>x.type==='followup'&&x.trackingVersion==='v9-d1-followup-v1').length;$9('v9coverage').textContent='D1 follow-up records: '+d1+' · '+(d1?'Presence does not establish complete quote coverage.':'No D1 quotes found; early-exit coverage is unverified.');$9('v9status').textContent=(r.collectionComplete?'500-signal collection complete; pending trades may remain.':'Forward collection in progress.')+' Export timestamp: '+(data.exportedAt||'unknown');report={...r,exportedAt:data.exportedAt||null,d1FollowupCount:d1};$9('v9download').disabled=false;}catch(err){if(seq===generation)$9('v9status').textContent='Import rejected: '+err.message;}});
+$9('v9download').addEventListener('click',()=>{if(!report)return;const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='chazz-labs-v9-portfolios.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+
+})();</script></body></html>
