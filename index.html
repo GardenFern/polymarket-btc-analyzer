@@ -93,6 +93,30 @@ main > .view-heading{display:none}
 .btc15-foot{margin:12px 0 0}
 @media(max-width:720px){.btc15-feature{grid-template-columns:1fr 1fr}.btc15-main{grid-column:1/-1;grid-row:1}.btc15-metrics{grid-template-columns:1fr 1fr}.btc15-section-title{flex-wrap:wrap}.btc15-top h2{font-size:21px}#btc15Canvas{height:230px}}
 
+</style><style>
+/* Private notification controls, aligned with the cream / sage workspace. */
+.btc15-session{margin:16px 0;padding:17px;border:1px solid #cbd6c8;border-radius:12px;background:#f2f5ee;color:#302e29}
+.btc15-session [hidden]{display:none!important}
+.btc15-session-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.btc15-session-head h3{font-size:17px;font-weight:700;margin:0 0 3px;color:#302e29}
+.btc15-session-head p{margin:0;font-size:13px;color:#575b50}
+.btc15-session-badge{flex:none;font-size:12px;line-height:1.3;font-weight:700;padding:7px 11px;border:1px solid #cbd6c8;border-radius:99px;background:#e7eae2;color:#414d42}
+.btc15-session-badge[data-state="active"]{background:#dcecdc;color:#2b573a;border-color:#abcdb1}
+.btc15-session-badge[data-state="warning"]{background:#fff0d7;color:#624413;border-color:#d9bf8f}
+.btc15-session-auth{margin-top:15px}.btc15-session-auth label,.btc15-session-duration legend{font-size:13px;font-weight:650;color:#344e3d}
+.btc15-session-auth-row{display:flex;align-items:center;gap:8px;margin-top:6px}.btc15-session-auth-row input{min-width:0;flex:1;margin:0;background:#fffdf9;color:#302e29;font-size:14px}
+.btc15-session button{width:auto;min-height:42px;margin:0;padding:10px 15px;border-radius:8px;font-size:14px;font-weight:650;cursor:pointer;line-height:1.3}
+.btc15-session button:disabled{opacity:.55;cursor:not-allowed}.btc15-session button:focus-visible,.btc15-session input:focus-visible{outline:2px solid #466d57;outline-offset:2px}
+.btc15-session .btc15-session-primary{background:#344c40;border-color:#344c40;color:#fff}.btc15-session .btc15-session-primary:hover:not(:disabled){background:#466d57}
+.btc15-session-state{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;padding:12px 0;color:#414d42}.btc15-session-state strong{font-size:15px;color:#302e29}
+.btc15-session-duration{border:0;padding:0;margin:0 0 13px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;min-width:0}.btc15-session-duration legend{padding:0;margin-bottom:6px}
+.btc15-session-duration label{display:flex;align-items:center;gap:8px;min-height:53px;padding:10px;border:1px solid #cbd6c8;border-radius:8px;background:#fffdf9;cursor:pointer;color:#302e29;min-width:0}
+.btc15-session-duration label:has(input:checked){background:#e1eadf;border-color:#829c84}.btc15-session-duration input{width:auto;flex:none;accent-color:#466d57;margin:0;padding:0}.btc15-session-duration label strong{display:block;font-size:14px}.btc15-session-duration label small{display:block;line-height:1.3;font-size:11px;color:#575b50}
+.btc15-session-actions{display:flex;gap:8px;flex-wrap:wrap}.btc15-session-actions button{flex:1;min-width:130px}.btc15-session .btc15-session-stop{background:#fffdf9;border-color:#b78176;color:#873f36}.btc15-session .btc15-session-stop:hover:not(:disabled){background:#f9e5df}
+.btc15-session-secondary{display:flex;flex-wrap:wrap;gap:18px}.btc15-session .btc15-session-lock{margin-top:8px;background:transparent;border-color:transparent;padding:5px 0;min-height:36px;text-decoration:underline;color:#385f49;font-size:12px}
+.btc15-session-note,.btc15-session-message{margin:6px 0 0;font-size:12px;color:#575b50;line-height:1.5}.btc15-session-message[data-error="true"]{color:#873f36;font-weight:600}
+@media(max-width:720px){.btc15-session-duration{grid-template-columns:repeat(2,minmax(0,1fr))}.btc15-session{padding:14px}.btc15-session-auth-row button{flex:none}.btc15-session-actions button{min-width:115px}}
+
 </style></head><body><main><header class="studio-header"><div class="brand-wrap"><div class="brand-mark" aria-hidden="true">CL</div><div><div class="studio-brand">chazz labs.</div><div class="studio-kicker">MARKET RESEARCH STUDIO</div></div></div><span class="mode-pill">● PAPER MODE ONLY</span></header><div class="studio-intro"><h1 id="studioTitle">Market overview</h1><p id="studioSubtitle">BTC · 15-minute market research</p></div><nav aria-label="Dashboard sections" class="studio-nav">
 <button aria-selected="true" class="navtab" data-tab="home" type="button">Overview</button>
 <button aria-selected="false" class="navtab" data-tab="live" type="button">V11 Live</button><button aria-selected="false" class="navtab" data-tab="forecast" type="button">BTC Forecast</button><button aria-selected="false" class="navtab" data-tab="v12" type="button">V12</button>
@@ -151,6 +175,26 @@ main > .view-heading{display:none}
     <div class="btc15-card btc15-main"><span>Experimental next forecast</span><strong id="btc15Estimate">—</strong><small id="btc15Target">Awaiting a recorded forecast</small><div id="btc15Change" class="btc15-change">—</div></div>
     <div class="btc15-card"><span>Unchanged-price benchmark</span><strong id="btc15Baseline">—</strong><small id="btc15Range">Historical error range: —</small></div>
   </div>
+  <section class="btc15-session" aria-labelledby="btc15SessionTitle">
+    <div class="btc15-session-head"><div><h3 id="btc15SessionTitle">Notification control</h3><p>Start a private alert session whenever you want.</p></div><span id="btc15SessionBadge" class="btc15-session-badge" data-state="locked">Locked</span></div>
+    <form id="btc15SessionAuth" class="btc15-session-auth">
+      <label for="btc15SessionToken">Notification control token</label>
+      <div class="btc15-session-auth-row"><input id="btc15SessionToken" type="password" autocomplete="off" placeholder="Enter private token" required><button type="submit" class="btc15-session-primary" id="btc15SessionUnlock">Unlock</button></div>
+    </form>
+    <div id="btc15SessionControls" hidden>
+      <div class="btc15-session-state"><strong id="btc15SessionState">—</strong><span id="btc15SessionLimit">—</span></div>
+      <fieldset class="btc15-session-duration"><legend>Session length</legend>
+        <label><input type="radio" name="btc15-duration" value="1h"><span><strong>1 hour</strong><small>Up to 4 alerts</small></span></label>
+        <label><input type="radio" name="btc15-duration" value="2h" checked><span><strong>2 hours</strong><small>Up to 8 alerts</small></span></label>
+        <label><input type="radio" name="btc15-duration" value="4h"><span><strong>4 hours</strong><small>Up to 16 alerts</small></span></label>
+        <label><input type="radio" name="btc15-duration" value="manual"><span><strong>Manual</strong><small>Until stopped</small></span></label>
+      </fieldset>
+      <div class="btc15-session-actions"><button type="button" id="btc15SessionStart" class="btc15-session-primary">Start notifications</button><button type="button" id="btc15SessionStop" class="btc15-session-stop" disabled>Stop notifications</button></div>
+      <div class="btc15-session-secondary"><button type="button" id="btc15SessionCheck" class="btc15-session-lock">Check status</button><button type="button" id="btc15SessionLock" class="btc15-session-lock">Lock controls</button></div>
+      <p class="btc15-session-note">Available day or night. Up to 36 forecast notification attempts per rolling 24 hours. Closing the app or locking the controls does not stop the session. Research continues with alerts paused.</p>
+    </div>
+    <p id="btc15SessionMessage" role="status" class="btc15-session-message">Unlock to manage alerts. The token is not saved by the app.</p>
+  </section>
   <div class="btc15-notice">The experimental model did not outperform the unchanged-price benchmark in historical testing. The forecast is not a trade signal. The range is based on historical errors, not a verified probability interval.</div>
   <div class="btc15-chart">
     <div class="btc15-section-title"><h3>BTC price history</h3><span>1-minute closed candles · refreshed every 15 minutes</span></div>
@@ -1489,6 +1533,55 @@ document.addEventListener('visibilitychange',refresh);
 window.addEventListener('resize',canvas);
 setInterval(()=>{if(!PANEL.hidden&&data?.recent?.[0]?.status==='PENDING'&&Date.now()>=data.recent[0].target_ms)render(data);},15000);
 setInterval(refresh,60000);
+})();
+
+</script><script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id),panel=$('btc15Panel'),URL='https://chazz-labs-btc-forecast.superi00024.workers.dev/notification-control';
+let token='',busy=false,state=null; // never put a token in persistent browser storage or a URL
+const format=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+const msg=(value,error=false)=>{$('btc15SessionMessage').textContent=value;$('btc15SessionMessage').dataset.error=String(error);};
+const badge=(value,kind)=>{$('btc15SessionBadge').textContent=value;$('btc15SessionBadge').dataset.state=kind;};
+function buttons(){
+ $('btc15SessionUnlock').disabled=busy;
+ $('btc15SessionStart').disabled=busy||!state||!state.alertzyConfigured;
+ $('btc15SessionStop').disabled=busy||!state||!state.active;
+ $('btc15SessionLock').disabled=busy;
+ $('btc15SessionCheck').disabled=busy;
+}
+function lock(){token='';state=null;$('btc15SessionToken').value='';$('btc15SessionAuth').hidden=false;$('btc15SessionControls').hidden=true;badge('Locked','locked');msg('Controls locked. Any active session continues until it ends or you stop it.');buttons();}
+function render(r){
+ if(r.version!=='session-001'||typeof r.active!=='boolean'||!Number.isFinite(r.remaining))throw Error('Unexpected session response');
+ state=r;$('btc15SessionAuth').hidden=true;$('btc15SessionControls').hidden=false;
+ const warning=r.status==='CAP_REACHED'||r.status==='ACCOUNT_KEY_MISSING';
+ badge(r.status==='CAP_REACHED'?'Cap reached':r.status==='ACCOUNT_KEY_MISSING'?'Alertzy unavailable':r.active?'Active':'Paused',warning?'warning':r.active?'active':'locked');
+ $('btc15SessionState').textContent=r.active?(r.expiresAt===null?'Active until manually stopped':'Active until '+format.format(new Date(r.expiresAt))+' ET'):(r.status==='EXPIRED'?'Session ended':'Notifications paused');
+ $('btc15SessionLimit').textContent=r.remaining+' of '+r.cap+' alert attempts available (24h)';
+ $('btc15SessionStart').textContent=r.active?'Restart session':'Start notifications';
+ msg(r.status==='CAP_REACHED'?'Cap reached. No more forecast alerts until capacity becomes available.':r.status==='ACCOUNT_KEY_MISSING'?'Alertzy key is not configured.':r.active?'Alerts are sent on future successful 15-minute forecast checks.':'Research continues even when notifications are paused.',warning);
+ buttons();
+}
+function human(e){const known={UNAUTHORIZED:'Token not accepted. Check your private token.',CONTROL_NOT_CONFIGURED:'Deploy the session Worker and add the notification control secret.',CONTROL_DATABASE_UNAVAILABLE:'Control database unavailable. Verify the session table.',ACCOUNT_KEY_MISSING:'Alertzy key is missing.',INVALID_DURATION:'Select a valid session length.'};return known[e]||e;}
+async function request(auth,body){
+ if(busy)return;busy=true;buttons();
+ try{
+   const options={method:body?'POST':'GET',headers:{'X-Notification-Token':auth},credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(12000)};
+   if(body){options.headers['Content-Type']='application/json';options.body=JSON.stringify(body);}
+   const res=await fetch(URL,options),data=await res.json();
+   if(!res.ok){if(res.status===401){lock();}throw Error(human(data.error||'HTTP '+res.status));}
+   render(data);token=auth;$('btc15SessionToken').value='';
+ }catch(e){msg((body?'Session change not confirmed. Refresh before trying again. ':'')+e.message,true);}
+ finally{busy=false;buttons();}
+}
+$('btc15SessionAuth').addEventListener('submit',e=>{e.preventDefault();const auth=$('btc15SessionToken').value.trim();if(auth)request(auth);});
+$('btc15SessionStart').addEventListener('click',()=>{if(!token)return;const duration=panel.querySelector('input[name="btc15-duration"]:checked')?.value;if(duration)request(token,{action:'start',duration});});
+$('btc15SessionStop').addEventListener('click',()=>{if(token)request(token,{action:'stop'});});
+$('btc15SessionLock').addEventListener('click',lock);
+$('btc15SessionCheck').addEventListener('click',()=>{if(token)request(token);});
+function refresh(){if(token&&!busy&&!panel.hidden&&!document.hidden)request(token);}
+window.addEventListener('chazz:view',e=>{if(e.detail==='forecast')refresh();});
+document.addEventListener('visibilitychange',refresh);setInterval(refresh,60000);buttons();
 })();
 
 </script></body></html>
