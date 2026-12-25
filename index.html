@@ -51,9 +51,43 @@ main > .view-heading{display:none}
 .v12-section{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.v12-section h3{font-size:16px;margin:0 0 12px}.v12-position-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}.v12-position-grid .v12-card p{margin:6px 0;font-size:13px;overflow-wrap:anywhere}.v12-check{font-size:13px;color:var(--muted);overflow-wrap:anywhere}.v12-check p{margin:6px 0}.v12-trade-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}.v12-trade-row p{margin:3px 0}.v12-trade-row strong{font-variant-numeric:tabular-nums}.v12-method{border-top:1px solid var(--line);margin-top:20px;padding-top:14px;font-size:13px}.v12-method summary{cursor:pointer;font-weight:650}
 @media(max-width:420px){.studio-nav .navtab,.archive-toggle{padding:8px 6px;font-size:11px}.studio-nav{gap:1px}.v12-heading{flex-wrap:wrap}.v12-value{font-size:25px}}
 
+</style><style>
+.btc15-panel{--b15-accent:#5fd5c5;--b15-muted:#93a7b9;--b15-line:rgba(148,174,196,.18);--b15-card:rgba(13,24,38,.72);color:#e8eef5}
+.btc15-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:12px}
+.btc15-kicker{color:var(--b15-accent);font-size:11px;font-weight:700;letter-spacing:.12em;margin-bottom:5px}
+.btc15-top h2{font-size:24px;margin:0 0 6px}
+.btc15-refresh{background:#183448;border:1px solid #3b556b;border-radius:9px;color:#cde9ee;padding:9px 14px;cursor:pointer}
+.btc15-refresh:hover{background:#23465a}
+.btc15-status{border:1px solid var(--b15-line);border-radius:9px;padding:9px 12px;color:var(--b15-muted);font-size:12px;margin:12px 0 16px}
+.btc15-feature{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:10px}
+.btc15-card{padding:15px;background:var(--b15-card);border:1px solid var(--b15-line);border-radius:11px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.btc15-card span{font-size:12px;color:var(--b15-muted)}
+.btc15-card strong{font-size:clamp(18px,2.1vw,29px);font-variant-numeric:tabular-nums;line-height:1.15;letter-spacing:-.045em;overflow-wrap:anywhere}
+.btc15-card small{font-size:11px;color:var(--b15-muted);line-height:1.5}
+.btc15-main{border-color:rgba(95,213,197,.36);background:linear-gradient(125deg,rgba(19,62,63,.64),rgba(13,24,38,.72))}
+.btc15-main strong{color:#b1f5e8}
+.btc15-change{font-size:13px;color:var(--b15-accent)}
+.btc15-notice{margin:13px 0;padding:12px 13px;border-radius:8px;background:rgba(167,130,52,.09);border:1px solid rgba(218,173,79,.26);font-size:12px;line-height:1.5;color:#dfc48b}
+.btc15-chart{padding:14px;background:var(--b15-card);border:1px solid var(--b15-line);border-radius:11px;margin:15px 0 18px}
+.btc15-section-title{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:16px 0 9px}
+.btc15-chart .btc15-section-title{margin:0 0 7px}
+.btc15-section-title h3{font-size:15px;margin:0;color:#e8eef5}
+.btc15-section-title span,.btc15-chart-note,.btc15-foot{font-size:11px;color:var(--b15-muted);line-height:1.5}
+#btc15Canvas{display:block;width:100%;height:270px;background:#0c1825;border-radius:8px}
+.btc15-chart-note{margin:8px 0 0}
+.btc15-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.btc15-metrics strong{font-size:23px}
+.btc15-tablewrap{overflow:auto;border:1px solid var(--b15-line);border-radius:10px}
+.btc15-table{width:100%;border-collapse:collapse;min-width:575px;font-size:12px}
+.btc15-table th,.btc15-table td{text-align:left;white-space:nowrap;padding:10px 12px;border-bottom:1px solid var(--b15-line);font-variant-numeric:tabular-nums}
+.btc15-table th{color:var(--b15-muted);font-weight:600;background:var(--b15-card)}
+.btc15-table tr:last-child td{border-bottom:0}
+.btc15-foot{margin:12px 0 0}
+@media(max-width:720px){.btc15-feature{grid-template-columns:1fr 1fr}.btc15-main{grid-column:1/-1;grid-row:1}.btc15-metrics{grid-template-columns:1fr 1fr}.btc15-section-title{flex-wrap:wrap}.btc15-top h2{font-size:21px}#btc15Canvas{height:230px}}
+
 </style></head><body><main><header class="studio-header"><div class="brand-wrap"><div class="brand-mark" aria-hidden="true">CL</div><div><div class="studio-brand">chazz labs.</div><div class="studio-kicker">MARKET RESEARCH STUDIO</div></div></div><span class="mode-pill">● PAPER MODE ONLY</span></header><div class="studio-intro"><h1 id="studioTitle">Market overview</h1><p id="studioSubtitle">BTC · 15-minute market research</p></div><nav aria-label="Dashboard sections" class="studio-nav">
 <button aria-selected="true" class="navtab" data-tab="home" type="button">Overview</button>
-<button aria-selected="false" class="navtab" data-tab="live" type="button">V11 Live</button><button aria-selected="false" class="navtab" data-tab="v12" type="button">V12</button>
+<button aria-selected="false" class="navtab" data-tab="live" type="button">V11 Live</button><button aria-selected="false" class="navtab" data-tab="forecast" type="button">BTC Forecast</button><button aria-selected="false" class="navtab" data-tab="v12" type="button">V12</button>
 <button aria-selected="false" class="navtab" data-tab="paper" type="button">Paper trading</button>
 <div class="archive-menu" id="archiveMenu"><button id="archiveToggle" class="archive-toggle" type="button" aria-expanded="false" aria-controls="archivePop" aria-current="false">Archive <span class="archive-chevron" aria-hidden="true">▾</span></button><div class="archive-pop" id="archivePop" hidden>
 <button aria-selected="false" class="navtab" data-tab="research" type="button">Research lab</button>
@@ -97,6 +131,34 @@ main > .view-heading{display:none}
   <div class="v12-section"><h3>Recent closed positions</h3><div id="v12Closed"></div></div>
  </div>
  <details class="v12-method"><summary>Experiment rules and limitations</summary><p class="sub">A checks a developing one-minute candle; B requires a completed directional candle. Both use two-sided confirmed historical swings, an ATR-based touch and target-distance filter, a 20–50¢ modeled entry range and at most one position per portfolio per round. $10 modeled premium plus fees; 1¢ adverse execution adjustment each way. Exit thresholds are +85% and −50% net return on total entry debit, or verified settlement. One-minute cloud checks may miss short-lived moves; fills and stop prices are not guaranteed. Chart levels are visual overlays, not necessarily the specific levels selected by this experiment.</p></details>
+</section>
+<section class="panel view-panel btc15-panel" data-view="forecast" id="btc15Panel" hidden>
+  <div class="btc15-top">
+    <div><div class="btc15-kicker">BTC / USD · KRAKEN</div><h2>BTC Forecast</h2><p class="sub">Independent 15-minute price research. No contracts, simulated trades or orders.</p></div>
+    <button type="button" id="btc15Refresh" class="btc15-refresh">Refresh</button>
+  </div>
+  <div id="btc15Status" role="status" class="btc15-status">Awaiting connection to the forecast Worker.</div>
+  <div class="btc15-feature">
+    <div class="btc15-card"><span>Latest completed candle</span><strong id="btc15Spot">—</strong><small id="btc15SpotAt">Kraken BTC/USD</small></div>
+    <div class="btc15-card btc15-main"><span>Experimental next forecast</span><strong id="btc15Estimate">—</strong><small id="btc15Target">Awaiting a recorded forecast</small><div id="btc15Change" class="btc15-change">—</div></div>
+    <div class="btc15-card"><span>Unchanged-price benchmark</span><strong id="btc15Baseline">—</strong><small id="btc15Range">Historical error range: —</small></div>
+  </div>
+  <div class="btc15-notice">The experimental model did not outperform the unchanged-price benchmark in historical testing. The forecast is not a trade signal. The range is based on historical errors, not a verified probability interval.</div>
+  <div class="btc15-chart">
+    <div class="btc15-section-title"><h3>BTC price history</h3><span>1-minute closed candles · refreshed every 15 minutes</span></div>
+    <canvas id="btc15Canvas" aria-label="Kraken BTC USD historical candlestick chart" role="img"></canvas>
+    <p class="btc15-chart-note" id="btc15ChartNote">No candle data yet.</p>
+  </div>
+  <div class="btc15-section-title"><h3>Live forecast scorecard</h3><span id="btc15Counts">0 scored</span></div>
+  <div class="btc15-metrics">
+    <div class="btc15-card"><span>Model average error</span><strong id="btc15MAE">—</strong><small>Lower is better</small></div>
+    <div class="btc15-card"><span>Benchmark average error</span><strong id="btc15BaseMAE">—</strong><small>Same reference and outcome</small></div>
+    <div class="btc15-card"><span>Direction accuracy</span><strong id="btc15Direction">—</strong><small>Relative to the forecast reference</small></div>
+    <div class="btc15-card"><span>Within $50</span><strong id="btc15Within50">—</strong><small id="btc15Tolerance">Within $25: — · $100: —</small></div>
+  </div>
+  <div class="btc15-section-title"><h3>Recent predictions</h3><span id="btc15Notifications">Notifications: —</span></div>
+  <div class="btc15-tablewrap"><table class="btc15-table"><thead><tr><th>Issued / target (ET)</th><th>Reference</th><th>Forecast</th><th>Actual</th><th>Abs. error</th><th>Status</th></tr></thead><tbody id="btc15Rows"><tr><td colspan="6">Awaiting first scheduled forecast.</td></tr></tbody></table></div>
+  <p class="btc15-foot">The reference candle closes one minute before each scheduled issue; the target is the Kraken close at the next quarter hour. A late or missing quote is not replaced by an invented prediction.</p>
 </section>
 </main><script>
 const API='https://gateway.polymarket.us';const $=id=>document.getElementById(id);let override='',active='',windowEnd=0,runId=0,refBusy=false,lastRefSuccess=0,lastRefTimestamp=0,quoteBusy=false,lastQuoteSuccess=0,quoteMarket=null,marketVerified=false,refPrice=NaN,refCandleTime=0,sigmaMinute=NaN,upQuote=NaN,downQuote=NaN,verifiedTarget=NaN,lastForecast=null;
@@ -669,7 +731,7 @@ $('v84stake').addEventListener('input',v85Render);
 setInterval(()=>{v85AutoDecision();v85Render()},2000);setInterval(v85CheckSettlements,30000);setTimeout(v85CheckSettlements,4000);v85Render();v85AutoDecision();
 </script><script>(function(){
   const tabs=[...document.querySelectorAll('.navtab')], archive=document.getElementById('archiveMenu'), archiveToggle=document.getElementById('archiveToggle'), archivePop=document.getElementById('archivePop');
-  const labels={home:['Market overview','BTC · 15-minute market research'],live:['V11 Live','Cloud paper positions and current round decisions'],v12:['V12 Market Structure','Forward testing candle bounces and early exits'],paper:['Paper trading','Local hypothetical strategy portfolios'],research:['Research lab','Detailed model evidence and diagnostics'],data:['Data center','Local records and backups'],v9:['V9 Strategies','Historical strategy research'],v10:['V10 Execution','Forward-test execution research']};
+  const labels={home:['Market overview','BTC · 15-minute market research'],live:['V11 Live','Cloud paper positions and current round decisions'],v12:['V12 Market Structure','Forward testing candle bounces and early exits'],forecast:['BTC Forecast','Independent BTC/USD price research · 15-minute horizon'],paper:['Paper trading','Local hypothetical strategy portfolios'],research:['Research lab','Detailed model evidence and diagnostics'],data:['Data center','Local records and backups'],v9:['V9 Strategies','Historical strategy research'],v10:['V10 Execution','Forward-test execution research']};
   function closeArchive(){archivePop.hidden=true;archiveToggle.setAttribute('aria-expanded','false');}
   function selectView(view){
     if(!labels[view])return;
@@ -1338,6 +1400,87 @@ $('liveConnect').onclick=()=>{const t=$('liveToken').value.trim();if(!t)return;e
  $('v12Disconnect').addEventListener('click',()=>disconnect());
  document.addEventListener('visibilitychange',refresh);document.querySelector('[data-tab="v12"]').addEventListener('click',()=>setTimeout(refresh,0));
  setInterval(refresh,15000);
+})();
+
+</script><script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id), PANEL=$('btc15Panel');
+const URL='https://chazz-labs-btc-forecast.superi00024.workers.dev/forecast';
+const fmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit',hour12:true});
+const dayfmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+const price=n=>typeof n==='number'&&Number.isFinite(n)?n.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2}):'—';
+const pct=n=>typeof n==='number'&&Number.isFinite(n)?(100*n).toFixed(1)+'%':'—';
+const stamp=n=>typeof n==='number'&&Number.isFinite(n)?fmt.format(new Date(n))+' ET':'—';
+const set=(id,value)=>$(id).textContent=value;
+let data=null,busy=false;
+function canvas(){
+ const c=$('btc15Canvas');
+ if(PANEL.hidden||!c.clientWidth)return;
+ const dpr=window.devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;
+ c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);
+ const ctx=c.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,w,h);
+ const candles=(data?.chart||[]).filter(r=>[r.t,r.o,r.h,r.l,r.c].every(Number.isFinite)).slice(-90);
+ const f=data?.recent?.[0], active=f?.status==='PENDING'&&Date.now()<f.target_ms;
+ if(!candles.length){ctx.fillStyle='#97a9bb';ctx.font='13px sans-serif';ctx.textAlign='center';ctx.fillText('Waiting for closed candles',w/2,h/2);return;}
+ const pad={left:12,right:68,top:16,bottom:27},cw=w-pad.left-pad.right,ch=h-pad.top-pad.bottom;
+ if(cw<50)return;
+ const values=candles.flatMap(r=>[r.h,r.l]);if(active)values.push(f.range_low,f.range_high,f.estimate);
+ let lo=Math.min(...values),hi=Math.max(...values);
+ if(hi===lo){lo-=1;hi+=1}const spread=hi-lo;lo-=spread*.07;hi+=spread*.07;
+ const start=candles[0].t,end=Math.max(candles.at(-1).t+60000,active?f.target_ms:0),span=Math.max(end-start,60000);
+ const x=t=>pad.left+(t-start)/span*cw,y=p=>pad.top+(hi-p)/(hi-lo)*ch;
+ ctx.font='10px sans-serif';ctx.fillStyle='#93a7b9';ctx.strokeStyle='rgba(148,174,196,.15)';ctx.textAlign='left';
+ for(let i=0;i<=4;i++){const val=lo+(hi-lo)*i/4,py=y(val);ctx.beginPath();ctx.moveTo(pad.left,py);ctx.lineTo(w-pad.right,py);ctx.stroke();ctx.fillText(Math.round(val).toLocaleString('en-US'),w-pad.right+6,py+3);}
+ const width=Math.max(1,Math.min(6,cw*60000/span*.7));
+ for(const r of candles){const px=x(r.t+30000),color=r.c>=r.o?'#59d1ad':'#e37480';ctx.strokeStyle=color;ctx.fillStyle=color;ctx.beginPath();ctx.moveTo(px,y(r.h));ctx.lineTo(px,y(r.l));ctx.stroke();ctx.fillRect(px-width/2,Math.min(y(r.o),y(r.c)),width,Math.max(1,Math.abs(y(r.o)-y(r.c))));}
+ if(active&&[f.anchor_at,f.anchor,f.target_ms,f.estimate,f.range_low,f.range_high].every(Number.isFinite)){
+   const tx=x(f.target_ms);ctx.strokeStyle='#77c8ed';ctx.fillStyle='#77c8ed';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(x(f.anchor_at),y(f.anchor));ctx.lineTo(tx,y(f.estimate));ctx.stroke();ctx.setLineDash([]);
+   ctx.beginPath();ctx.moveTo(tx,y(f.range_low));ctx.lineTo(tx,y(f.range_high));ctx.stroke();ctx.beginPath();ctx.arc(tx,y(f.estimate),3,0,2*Math.PI);ctx.fill();
+ }
+ ctx.fillStyle='#93a7b9';ctx.font='10px sans-serif';ctx.textAlign='center';
+ for(let i=0;i<3;i++){const t=start+span*i/2;ctx.fillText(fmt.format(new Date(t)),x(t)+(i===0?22:i===2?-20:0),h-8);}
+}
+function render(r){
+ data=r;
+ const age=Number.isFinite(r.lastGoodAt)?Date.now()-r.lastGoodAt:null;
+ const latest=r.chart?.at(-1), f=r.recent?.[0],active=f?.status==='PENDING'&&Date.now()<f.target_ms;
+ const stale=age!==null&&age>20*60000;
+ const status=r.status==='WAITING'?'Awaiting first scheduled forecast':r.status==='OK'?(stale?'Data delayed':'Connected · latest scheduled check'):('Cloud '+String(r.status||'unavailable').replaceAll('_',' ').toLowerCase());
+ set('btc15Status',status+(r.checkedAt?' · '+stamp(r.checkedAt):'')+(r.reason?' · '+r.reason:''));
+ set('btc15Spot',price(latest?.c));set('btc15SpotAt',latest?'Closed '+stamp(latest.t+60000)+' · '+(stale?'delayed snapshot':'cached snapshot'):'Kraken BTC/USD');
+ set('btc15Estimate',active?price(f.estimate):'—');set('btc15Target',active?'Target '+stamp(f.target_ms):'Awaiting next recorded forecast');
+ set('btc15Baseline',active?price(f.anchor):'—');
+ set('btc15Range',active?'Historical range: '+price(f.range_low)+' – '+price(f.range_high):'Historical error range: —');
+ set('btc15Change',active?(f.estimate>=f.anchor?'+':'−')+price(Math.abs(f.estimate-f.anchor))+' vs. reference ( '+stamp(f.anchor_at)+' )':'—');
+ set('btc15ChartNote',latest?'Last closed candle '+stamp(latest.t+60000)+(active?' · blue dashed line: experimental forecast, not observed price.':''):'No candle data yet.');
+ const s=r.stats;
+ set('btc15MAE',price(s?.modelMAE));set('btc15BaseMAE',price(s?.baselineMAE));set('btc15Direction',pct(s?.directionAccuracy));set('btc15Within50',pct(s?.within50));set('btc15Tolerance','Within $25: '+pct(s?.within25)+' · $100: '+pct(s?.within100));
+ set('btc15Counts',s?s.scored+' scored · '+s.pending+' pending · '+s.unavailable+' unavailable':'0 scored');
+ set('btc15Notifications','Notifications: '+String(r.notificationMode||'OFF').toLowerCase());
+ const rows=$('btc15Rows');rows.replaceChildren();
+ if(!r.recent?.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=6;td.textContent='Awaiting first scheduled forecast.';tr.append(td);rows.append(tr);}
+ else for(const p of r.recent){const tr=document.createElement('tr'),fields=[dayfmt.format(new Date(p.issue_ms))+' → '+stamp(p.target_ms),price(p.anchor),price(p.estimate),price(p.actual),p.actual===null?'—':price(Math.abs(p.actual-p.estimate)),p.status];
+   for(const field of fields){const td=document.createElement('td');td.textContent=field;tr.append(td);}rows.append(tr);}
+ canvas();
+}
+async function refresh(){
+ if(busy||PANEL.hidden||document.hidden)return;
+ busy=true;$('btc15Refresh').disabled=true;
+ try{const response=await fetch(URL,{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(12000)});
+   if(!response.ok)throw Error('HTTP '+response.status);
+   const r=await response.json();
+   if(r.version!=='btc-forecast-001'||!Array.isArray(r.recent)||!Array.isArray(r.chart))throw Error('Unexpected forecast report');
+   render(r);
+ }catch(e){set('btc15Status','Not connected · '+e.message+(data?' · retaining last received report':' · deploy forecast Worker first'));if(data)render({...data,status:'DISCONNECTED',reason:'Refresh failed; retaining last received data'});}
+ finally{busy=false;$('btc15Refresh').disabled=false;}
+}
+$('btc15Refresh').addEventListener('click',refresh);
+window.addEventListener('chazz:view',e=>{if(e.detail==='forecast'){canvas();refresh();}});
+document.addEventListener('visibilitychange',refresh);
+window.addEventListener('resize',canvas);
+setInterval(()=>{if(!PANEL.hidden&&data?.recent?.[0]?.status==='PENDING'&&Date.now()>=data.recent[0].target_ms)render(data);},15000);
+setInterval(refresh,60000);
 })();
 
 </script></body></html>
