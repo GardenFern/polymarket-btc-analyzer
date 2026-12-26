@@ -117,6 +117,27 @@ main > .view-heading{display:none}
 .btc15-session-note,.btc15-session-message{margin:6px 0 0;font-size:12px;color:#575b50;line-height:1.5}.btc15-session-message[data-error="true"]{color:#873f36;font-weight:600}
 @media(max-width:720px){.btc15-session-duration{grid-template-columns:repeat(2,minmax(0,1fr))}.btc15-session{padding:14px}.btc15-session-auth-row button{flex:none}.btc15-session-actions button{min-width:115px}}
 
+</style><style>
+/* Observed accuracy: historical results, not a probability for the next forecast. */
+.btc15-accuracy{margin:14px 0 16px;padding:17px 18px;border:1px solid #d4ccbe;border-radius:12px;background:#f7f5ef;color:#302e29}
+.btc15-accuracy [hidden]{display:none!important}
+.btc15-accuracy-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px 18px;flex-wrap:wrap}
+.btc15-accuracy-head h3{font-size:17px;line-height:1.3;font-weight:700;color:#302e29;margin:0 0 4px}
+.btc15-accuracy-head p,.btc15-accuracy-sample{font-size:12px;line-height:1.45;color:#5f5b51;margin:0}
+.btc15-accuracy-sample{font-variant-numeric:tabular-nums;font-weight:650}
+.btc15-accuracy-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:13px}
+.btc15-accuracy-item{min-width:0;padding:12px 13px;border:1px solid #d8d3c7;border-radius:9px;background:#fffdf9}
+.btc15-accuracy-item.primary{border-color:#a9bda6;background:#eaf0e6}
+.btc15-accuracy-label{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.btc15-accuracy-label span{font-size:13px;font-weight:650;color:#344c40}
+.btc15-accuracy-label strong{font-size:23px;line-height:1.2;color:#302e29;font-weight:720;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+.btc15-accuracy-meter{height:9px;border-radius:99px;overflow:hidden;background:#d8ded3;margin:9px 0 7px}
+.btc15-accuracy-meter i{display:block;height:100%;border-radius:99px;background:#466d57;width:0}
+.btc15-accuracy-item small{display:block;font-size:12px;color:#5f5b51;line-height:1.35;font-variant-numeric:tabular-nums}
+.btc15-accuracy-note{font-size:12px;line-height:1.45;color:#5f5b51;margin:11px 0 0}
+.btc15-accuracy-empty{margin:12px 0 0;padding:11px 12px;border:1px solid #d8d3c7;background:#fffdf9;border-radius:8px;font-size:13px;font-weight:600;color:#4c5148}
+@media(max-width:720px){.btc15-accuracy{padding:14px}.btc15-accuracy-grid{grid-template-columns:1fr;gap:7px;margin-top:10px}.btc15-accuracy-item{padding:10px 12px;display:grid;grid-template-columns:1fr;gap:0}.btc15-accuracy-meter{margin:7px 0 5px;height:8px}.btc15-accuracy-label strong{font-size:20px}}
+
 </style></head><body><main><header class="studio-header"><div class="brand-wrap"><div class="brand-mark" aria-hidden="true">CL</div><div><div class="studio-brand">chazz labs.</div><div class="studio-kicker">MARKET RESEARCH STUDIO</div></div></div><span class="mode-pill">● PAPER MODE ONLY</span></header><div class="studio-intro"><h1 id="studioTitle">Market overview</h1><p id="studioSubtitle">BTC · 15-minute market research</p></div><nav aria-label="Dashboard sections" class="studio-nav">
 <button aria-selected="true" class="navtab" data-tab="home" type="button">Overview</button>
 <button aria-selected="false" class="navtab" data-tab="live" type="button">V11 Live</button><button aria-selected="false" class="navtab" data-tab="forecast" type="button">BTC Forecast</button><button aria-selected="false" class="navtab" data-tab="v12" type="button">V12</button>
@@ -175,6 +196,19 @@ main > .view-heading{display:none}
     <div class="btc15-card btc15-main"><span>Experimental next forecast</span><strong id="btc15Estimate">—</strong><small id="btc15Target">Awaiting a recorded forecast</small><div id="btc15Change" class="btc15-change">—</div></div>
     <div class="btc15-card"><span>Unchanged-price benchmark</span><strong id="btc15Baseline">—</strong><small id="btc15Range">Historical error range: —</small></div>
   </div>
+  <section class="btc15-accuracy" aria-labelledby="btc15AccuracyTitle">
+    <div class="btc15-accuracy-head">
+      <div><h3 id="btc15AccuracyTitle">Historical forecast accuracy</h3><p>Observed price error across scored forecasts</p></div>
+      <span id="btc15AccuracySample" class="btc15-accuracy-sample" role="status">Awaiting data</span>
+    </div>
+    <p id="btc15AccuracyEmpty" class="btc15-accuracy-empty">Collecting the first 100 scored forecasts.</p>
+    <div id="btc15AccuracyGrid" class="btc15-accuracy-grid" hidden>
+      <div class="btc15-accuracy-item"><div class="btc15-accuracy-label"><span>Within ±$25</span><strong id="btc15Accuracy25">—</strong></div><div id="btc15AccuracyMeter25" class="btc15-accuracy-meter" role="meter" aria-label="Historical accuracy within 25 dollars" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="btc15AccuracyFill25"></i></div><small id="btc15AccuracyCount25">—</small></div>
+      <div class="btc15-accuracy-item primary"><div class="btc15-accuracy-label"><span>Within ±$50</span><strong id="btc15Accuracy50">—</strong></div><div id="btc15AccuracyMeter50" class="btc15-accuracy-meter" role="meter" aria-label="Historical accuracy within 50 dollars" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="btc15AccuracyFill50"></i></div><small id="btc15AccuracyCount50">—</small></div>
+      <div class="btc15-accuracy-item"><div class="btc15-accuracy-label"><span>Within ±$100</span><strong id="btc15Accuracy100">—</strong></div><div id="btc15AccuracyMeter100" class="btc15-accuracy-meter" role="meter" aria-label="Historical accuracy within 100 dollars" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="btc15AccuracyFill100"></i></div><small id="btc15AccuracyCount100">—</small></div>
+    </div>
+    <p class="btc15-accuracy-note">All scored live forecasts from this model. These are historical hit rates, not confidence probabilities for the next forecast.</p>
+  </section>
   <section class="btc15-session" aria-labelledby="btc15SessionTitle">
     <div class="btc15-session-head"><div><h3 id="btc15SessionTitle">Notification control</h3><p>Start a private alert session whenever you want.</p></div><span id="btc15SessionBadge" class="btc15-session-badge" data-state="locked">Locked</span></div>
     <form id="btc15SessionAuth" class="btc15-session-auth">
@@ -206,7 +240,7 @@ main > .view-heading{display:none}
     <div class="btc15-card"><span>Model average error</span><strong id="btc15MAE">—</strong><small>Lower is better</small></div>
     <div class="btc15-card"><span>Benchmark average error</span><strong id="btc15BaseMAE">—</strong><small>Same reference and outcome</small></div>
     <div class="btc15-card"><span>Direction accuracy</span><strong id="btc15Direction">—</strong><small>Relative to the forecast reference</small></div>
-    <div class="btc15-card"><span>Within $50</span><strong id="btc15Within50">—</strong><small id="btc15Tolerance">Within $25: — · $100: —</small></div>
+    <div class="btc15-card"><span>Historical range coverage</span><strong id="btc15RangeCoverage">—</strong><small>Actual prices inside the historical error range</small></div>
   </div>
   <div class="btc15-section-title"><h3>Recent predictions</h3><span id="btc15Notifications">Notifications: —</span></div>
   <div class="btc15-tablewrap"><table class="btc15-table"><thead><tr><th>Issued / target (ET)</th><th>Reference</th><th>Forecast</th><th>Actual</th><th>Abs. error</th><th>Status</th></tr></thead><tbody id="btc15Rows"><tr><td colspan="6">Awaiting first scheduled forecast.</td></tr></tbody></table></div>
@@ -1493,6 +1527,29 @@ function canvas(){
  ctx.fillStyle='#d1ded8';ctx.font='11px sans-serif';ctx.textAlign='center';
  for(let i=0;i<3;i++){const t=start+span*i/2;ctx.fillText(fmt.format(new Date(t)),x(t)+(i===0?22:i===2?-20:0),h-8);}
 }
+function renderAccuracy(r){
+ const s=r.stats,n=Number.isSafeInteger(s?.scored)&&s.scored>=0?s.scored:0;
+ const stale=r.status!=='OK'||!Number.isFinite(r.lastGoodAt)||Date.now()-r.lastGoodAt>20*60000;
+ const sample=n?n.toLocaleString('en-US')+' scored · '+(stale?'last available report':('as of '+stamp(r.checkedAt))):'Awaiting data';
+ set('btc15AccuracySample',sample);
+ const rates=[s?.within25,s?.within50,s?.within100];
+ const valid=rates.every(x=>Number.isFinite(x)&&x>=0&&x<=1)&&rates[0]<=rates[1]&&rates[1]<=rates[2];
+ const ready=n>=100&&valid;
+ $('btc15AccuracyGrid').hidden=!ready;
+ $('btc15AccuracyEmpty').hidden=ready;
+ if(!ready){
+   set('btc15AccuracyEmpty',n<100?'Collecting data · '+n+' / 100 scored forecasts':'Accuracy data unavailable in this report.');
+   for(const t of [25,50,100]){set('btc15Accuracy'+t,'—');set('btc15AccuracyCount'+t,'—');$('btc15AccuracyFill'+t).style.width='0%';$('btc15AccuracyMeter'+t).setAttribute('aria-valuenow','0');$('btc15AccuracyMeter'+t).setAttribute('aria-valuetext','Unavailable');}
+   return;
+ }
+ [25,50,100].forEach((t,i)=>{
+   const proportion=rates[i],percent=pct(proportion),hits=Math.round(n*proportion);
+   set('btc15Accuracy'+t,percent);set('btc15AccuracyCount'+t,hits.toLocaleString('en-US')+' of '+n.toLocaleString('en-US')+' forecasts');
+   $('btc15AccuracyFill'+t).style.width=(proportion*100)+'%';
+   $('btc15AccuracyMeter'+t).setAttribute('aria-valuenow',String(proportion*100));
+   $('btc15AccuracyMeter'+t).setAttribute('aria-valuetext',percent+'; '+hits+' of '+n+' scored forecasts');
+ });
+}
 function render(r){
  data=r;
  const age=Number.isFinite(r.lastGoodAt)?Date.now()-r.lastGoodAt:null;
@@ -1507,7 +1564,7 @@ function render(r){
  set('btc15Change',active?(f.estimate>=f.anchor?'+':'−')+price(Math.abs(f.estimate-f.anchor))+' vs. reference ( '+stamp(f.anchor_at)+' )':'—');
  set('btc15ChartNote',latest?'Last closed candle '+stamp(latest.t+60000)+(active?' · blue dashed line: experimental forecast, not observed price.':''):'No candle data yet.');
  const s=r.stats;
- set('btc15MAE',price(s?.modelMAE));set('btc15BaseMAE',price(s?.baselineMAE));set('btc15Direction',pct(s?.directionAccuracy));set('btc15Within50',pct(s?.within50));set('btc15Tolerance','Within $25: '+pct(s?.within25)+' · $100: '+pct(s?.within100));
+ set('btc15MAE',price(s?.modelMAE));set('btc15BaseMAE',price(s?.baselineMAE));set('btc15Direction',pct(s?.directionAccuracy));set('btc15RangeCoverage',Number.isFinite(s?.rangeCoverage)&&s.rangeCoverage>=0&&s.rangeCoverage<=1?pct(s.rangeCoverage):'—');renderAccuracy(r);
  set('btc15Counts',s?s.scored+' scored · '+s.pending+' pending · '+s.unavailable+' unavailable':'0 scored');
  set('btc15Notifications','Notifications: '+String(r.notificationMode||'OFF').toLowerCase());
  const rows=$('btc15Rows');rows.replaceChildren();
